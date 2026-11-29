@@ -1,0 +1,51 @@
+name: Compilar EXE
+
+on:
+  push:
+  workflow_dispatch:
+
+jobs:
+  windows:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Descomprimir el código si se subió como .zip
+        shell: pwsh
+        run: |
+          $zip = Get-ChildItem -Path . -Filter *.zip -File | Select-Object -First 1
+          if ($zip -and -not (Test-Path mecapro)) {
+            Expand-Archive -Path $zip.FullName -DestinationPath _tmp -Force
+            $root = Get-ChildItem _tmp -Directory | Where-Object { Test-Path (Join-Path $_.FullName 'mecapro') } | Select-Object -First 1
+            if (-not $root) { $root = Get-Item _tmp }
+            Copy-Item -Path (Join-Path $root.FullName '*') -Destination . -Recurse -Force
+          }
+          if (-not (Test-Path mecapro/main.py)) { Write-Error "No se encontró mecapro/main.py"; exit 1 }
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Instalar dependencias
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt pyinstaller
+
+      - name: Autoprueba
+        env:
+          QT_QPA_PLATFORM: offscreen
+        run: python tests/selftest.py
+
+      - name: Crear MecaPro.exe
+        run: >
+          pyinstaller MecaPro.py --noconfirm --onefile --windowed --name MecaPro
+          --icon mecapro/assets/icon.ico
+          --add-data "mecapro/assets;mecapro/assets"
+          --exclude-module tkinter --exclude-module pkg_resources --exclude-module setuptools
+
+      - name: Subir MecaPro.exe
+        uses: actions/upload-artifact@v4
+        with:
+          name: MecaPro-Windows
+          path: dist/MecaPro.exe
+          retention-days: 30
