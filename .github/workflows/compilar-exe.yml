@@ -4,6 +4,9 @@ on:
   push:
   workflow_dispatch:
 
+permissions:
+  contents: write
+
 jobs:
   windows:
     runs-on: windows-latest
@@ -40,12 +43,41 @@ jobs:
         run: >
           pyinstaller MecaPro.py --noconfirm --onefile --windowed --name MecaPro
           --icon mecapro/assets/icon.ico
+          --version-file version_info.txt
           --add-data "mecapro/assets;mecapro/assets"
           --exclude-module tkinter --exclude-module pkg_resources --exclude-module setuptools --hidden-import sounddevice --hidden-import segno
 
       - name: Subir MecaPro.exe
+        id: subir
         uses: actions/upload-artifact@v4
         with:
           name: MecaPro-Windows
           path: dist/MecaPro.exe
           retention-days: 30
+    outputs:
+      artifact-id: ${{ steps.subir.outputs.artifact-id }}
+
+  # Solo cuando publicas una versión con etiqueta (ej. v2.0.0): firma con SignPath y crea el Release.
+  firmar:
+    needs: windows
+    if: startsWith(github.ref, 'refs/tags/v')
+    runs-on: ubuntu-latest
+    steps:
+      - name: Enviar a SignPath y esperar la firma
+        uses: signpath/github-action-submit-signing-request@v1
+        with:
+          api-token: ${{ secrets.SIGNPATH_API_TOKEN }}
+          organization-id: ${{ vars.SIGNPATH_ORGANIZATION_ID }}
+          project-slug: mecapro
+          signing-policy-slug: release-signing
+          artifact-configuration-slug: mecapro-exe
+          github-artifact-id: ${{ needs.windows.outputs.artifact-id }}
+          wait-for-completion: true
+          wait-for-completion-timeout-in-seconds: 86400
+          output-artifact-directory: firmado
+
+      - name: Publicar Release con el EXE firmado
+        uses: softprops/action-gh-release@v2
+        with:
+          files: firmado/MecaPro.exe
+          generate_release_notes: true
