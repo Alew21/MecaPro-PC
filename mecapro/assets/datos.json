@@ -1,0 +1,6495 @@
+{
+"materials": [
+{
+"name": "AISI 1010",
+"condition": "HR",
+"category": "Aceros al carbono",
+"sut": 320.0,
+"sy": 180.0,
+"e": 207.0,
+"density": 7870.0
+},
+{
+"name": "AISI 1010",
+"condition": "CD",
+"category": "Aceros al carbono",
+"sut": 370.0,
+"sy": 300.0,
+"e": 207.0,
+"density": 7870.0
+},
+{
+"name": "AISI 1018",
+"condition": "HR",
+"category": "Aceros al carbono",
+"sut": 400.0,
+"sy": 220.0,
+"e": 207.0,
+"density": 7870.0
+},
+{
+"name": "AISI 1018",
+"condition": "CD",
+"category": "Aceros al carbono",
+"sut": 440.0,
+"sy": 370.0,
+"e": 207.0,
+"density": 7870.0
+},
+{
+"name": "AISI 1020",
+"condition": "HR",
+"category": "Aceros al carbono",
+"sut": 380.0,
+"sy": 210.0,
+"e": 207.0,
+"density": 7870.0
+},
+{
+"name": "AISI 1020",
+"condition": "CD",
+"category": "Aceros al carbono",
+"sut": 470.0,
+"sy": 390.0,
+"e": 207.0,
+"density": 7870.0
+},
+{
+"name": "AISI 1030",
+"condition": "HR",
+"category": "Aceros al carbono",
+"sut": 470.0,
+"sy": 260.0,
+"e": 207.0,
+"density": 7850.0
+},
+{
+"name": "AISI 1030",
+"condition": "CD",
+"category": "Aceros al carbono",
+"sut": 520.0,
+"sy": 440.0,
+"e": 207.0,
+"density": 7850.0
+},
+{
+"name": "AISI 1035",
+"condition": "HR",
+"category": "Aceros al carbono",
+"sut": 500.0,
+"sy": 270.0,
+"e": 207.0,
+"density": 7850.0
+},
+{
+"name": "AISI 1035",
+"condition": "CD",
+"category": "Aceros al carbono",
+"sut": 550.0,
+"sy": 460.0,
+"e": 207.0,
+"density": 7850.0
+},
+{
+"name": "AISI 1040",
+"condition": "HR",
+"category": "Aceros al carbono",
+"sut": 520.0,
+"sy": 290.0,
+"e": 207.0,
+"density": 7850.0
+},
+{
+"name": "AISI 1040",
+"condition": "CD",
+"category": "Aceros al carbono",
+"sut": 590.0,
+"sy": 490.0,
+"e": 207.0,
+"density": 7850.0
+},
+{
+"name": "AISI 1045",
+"condition": "HR",
+"category": "Aceros al carbono",
+"sut": 570.0,
+"sy": 310.0,
+"e": 207.0,
+"density": 7850.0
+},
+{
+"name": "AISI 1045",
+"condition": "CD",
+"category": "Aceros al carbono",
+"sut": 630.0,
+"sy": 530.0,
+"e": 207.0,
+"density": 7850.0
+},
+{
+"name": "AISI 1050",
+"condition": "HR",
+"category": "Aceros al carbono",
+"sut": 620.0,
+"sy": 340.0,
+"e": 207.0,
+"density": 7850.0
+},
+{
+"name": "AISI 1050",
+"condition": "CD",
+"category": "Aceros al carbono",
+"sut": 690.0,
+"sy": 580.0,
+"e": 207.0,
+"density": 7850.0
+},
+{
+"name": "AISI 1060",
+"condition": "HR",
+"category": "Aceros al carbono",
+"sut": 680.0,
+"sy": 370.0,
+"e": 207.0,
+"density": 7850.0
+},
+{
+"name": "AISI 1080",
+"condition": "HR",
+"category": "Aceros al carbono",
+"sut": 770.0,
+"sy": 420.0,
+"e": 207.0,
+"density": 7850.0
+},
+{
+"name": "AISI 1095",
+"condition": "HR",
+"category": "Aceros al carbono",
+"sut": 830.0,
+"sy": 460.0,
+"e": 207.0,
+"density": 7850.0
+},
+{
+"name": "ASTM A36",
+"condition": "Estructural",
+"category": "Aceros al carbono",
+"sut": 400.0,
+"sy": 250.0,
+"e": 200.0,
+"density": 7850.0
+},
+{
+"name": "AISI 4140",
+"condition": "Recocido",
+"category": "Aceros aleados",
+"sut": 655.0,
+"sy": 415.0,
+"e": 205.0,
+"density": 7850.0
+},
+{
+"name": "AISI 4140",
+"condition": "Normalizado",
+"category": "Aceros aleados",
+"sut": 1020.0,
+"sy": 655.0,
+"e": 205.0,
+"density": 7850.0
+},
+{
+"name": "AISI 4340",
+"condition": "Recocido",
+"category": "Aceros aleados",
+"sut": 745.0,
+"sy": 470.0,
+"e": 205.0,
+"density": 7850.0
+},
+{
+"name": "AISI 4340",
+"condition": "Normalizado",
+"category": "Aceros aleados",
+"sut": 1280.0,
+"sy": 862.0,
+"e": 205.0,
+"density": 7850.0
+},
+{
+"name": "AISI 304",
+"condition": "Recocido",
+"category": "Inoxidables",
+"sut": 515.0,
+"sy": 205.0,
+"e": 193.0,
+"density": 8000.0
+},
+{
+"name": "AISI 316",
+"condition": "Recocido",
+"category": "Inoxidables",
+"sut": 515.0,
+"sy": 205.0,
+"e": 193.0,
+"density": 8000.0
+},
+{
+"name": "Al 5052",
+"condition": "H32",
+"category": "Aluminio",
+"sut": 228.0,
+"sy": 193.0,
+"e": 70.3,
+"density": 2680.0
+},
+{
+"name": "Al 6061",
+"condition": "T6",
+"category": "Aluminio",
+"sut": 310.0,
+"sy": 276.0,
+"e": 68.9,
+"density": 2700.0
+},
+{
+"name": "Al 6063",
+"condition": "T5",
+"category": "Aluminio",
+"sut": 186.0,
+"sy": 145.0,
+"e": 68.9,
+"density": 2700.0
+},
+{
+"name": "Al 2024",
+"condition": "T3",
+"category": "Aluminio",
+"sut": 483.0,
+"sy": 345.0,
+"e": 73.1,
+"density": 2780.0
+},
+{
+"name": "Al 7075",
+"condition": "T6",
+"category": "Aluminio",
+"sut": 572.0,
+"sy": 503.0,
+"e": 71.7,
+"density": 2810.0
+},
+{
+"name": "Fundición gris",
+"condition": "ASTM clase 30",
+"category": "Fundiciones",
+"sut": 207.0,
+"sy": 0.0,
+"e": 100.0,
+"density": 7200.0
+},
+{
+"name": "Fundición gris",
+"condition": "ASTM clase 40",
+"category": "Fundiciones",
+"sut": 276.0,
+"sy": 0.0,
+"e": 120.0,
+"density": 7200.0
+},
+{
+"name": "Fundición dúctil",
+"condition": "65-45-12",
+"category": "Fundiciones",
+"sut": 448.0,
+"sy": 310.0,
+"e": 169.0,
+"density": 7100.0
+},
+{
+"name": "Ti-6Al-4V",
+"condition": "Recocido",
+"category": "Otros",
+"sut": 950.0,
+"sy": 880.0,
+"e": 114.0,
+"density": 4430.0
+},
+{
+"name": "Cobre C11000",
+"condition": "Recocido",
+"category": "Otros",
+"sut": 220.0,
+"sy": 69.0,
+"e": 115.0,
+"density": 8890.0
+},
+{
+"name": "Nylon 6/6",
+"condition": "Típico",
+"category": "Otros",
+"sut": 80.0,
+"sy": 0.0,
+"e": 2.9,
+"density": 1140.0
+},
+{
+"name": "Acetal (POM)",
+"condition": "Típico",
+"category": "Otros",
+"sut": 69.0,
+"sy": 0.0,
+"e": 2.8,
+"density": 1410.0
+}
+],
+"articles": [
+{
+"id": "estrategias",
+"title": "Estrategias de mantenimiento",
+"category": "Gestión",
+"summary": "Correctivo, preventivo, predictivo, proactivo y cómo elegir según la criticidad.",
+"sections": [
+{
+"title": "Tipos",
+"body": "• Correctivo (a la falla): se repara cuando falla. Válido solo para equipos no críticos, baratos y con redundancia.\n• Preventivo (por tiempo o uso): tareas a intervalos fijos (horas, ciclos, calendario). Útil cuando la falla está ligada a la edad o al desgaste.\n• Predictivo (por condición): se mide un síntoma (vibración, temperatura, aceite, ultrasonido) y se interviene cuando aparece la falla potencial.\n• Proactivo: elimina la causa de la degradación (contaminación, desalineación, mala lubricación) para alargar la vida.\n• Mejorativo o de diseño: modifica el equipo para que la falla no vuelva a ocurrir."
+},
+{
+"title": "Curva P-F",
+"body": "P es el punto donde la falla empieza a ser detectable; F es la falla funcional. El intervalo de inspección predictiva debe ser menor que el intervalo P-F (regla práctica: la mitad o menos). Ejemplos de detección temprana a tardía: análisis de aceite y ultrasonido → vibración → temperatura → ruido audible → calor al tacto → humo o falla."
+},
+{
+"title": "Cómo elegir",
+"body": "Combina criticidad y patrón de falla. Equipos críticos (A): predictivo más proactivo. Equipos B: preventivo con inspecciones de condición. Equipos C: correctivo planificado. En el estudio clásico de Nowlan y Heap (aviación) solo alrededor del 11 % de los componentes mostró fallas relacionadas con la edad; por eso el reemplazo por tiempo no siempre mejora la confiabilidad."
+}
+]
+},
+{
+"id": "rcm",
+"title": "RCM: mantenimiento centrado en confiabilidad",
+"category": "Confiabilidad",
+"summary": "Las 7 preguntas de SAE JA1011 y cómo construir el plan.",
+"sections": [
+{
+"title": "Las 7 preguntas",
+"body": "1. ¿Cuáles son las funciones y los estándares de desempeño del activo en su contexto operacional?\n2. ¿De qué manera falla en cumplir sus funciones? (fallas funcionales)\n3. ¿Qué causa cada falla funcional? (modos de falla)\n4. ¿Qué sucede cuando ocurre cada falla? (efectos)\n5. ¿De qué manera importa cada falla? (consecuencias: ocultas, seguridad/ambiente, operacionales, no operacionales)\n6. ¿Qué puede hacerse para predecir o prevenir cada falla? (tareas proactivas)\n7. ¿Qué hacer si no se encuentra una tarea adecuada? (búsqueda de falla, rediseño, correr a la falla)"
+},
+{
+"title": "Lógica de decisión",
+"body": "Una tarea es válida si es técnicamente factible (existe un síntoma detectable o un patrón de edad) y si vale la pena (reduce el riesgo a un nivel tolerable o cuesta menos que la falla). Para fallas ocultas, como dispositivos de protección, se hacen pruebas de búsqueda de falla a intervalos definidos por la disponibilidad requerida."
+},
+{
+"title": "Resultado",
+"body": "Un plan con tareas a condición, de reacondicionamiento, de sustitución cíclica y de búsqueda de falla, cada una con frecuencia y responsable. Úsalo junto con el AMEF de MecaPro para registrar modos de falla y priorizar con el NPR."
+}
+]
+},
+{
+"id": "tpm",
+"title": "TPM: mantenimiento productivo total",
+"category": "Gestión",
+"summary": "Los 8 pilares, las 6 grandes pérdidas y el mantenimiento autónomo.",
+"sections": [
+{
+"title": "8 pilares",
+"body": "Mantenimiento autónomo, mantenimiento planificado, mejora enfocada (kaizen), mantenimiento de calidad, gestión temprana de equipos, educación y entrenamiento, seguridad y medio ambiente, y TPM en oficinas. La base son las 5S."
+},
+{
+"title": "6 grandes pérdidas",
+"body": "• Disponibilidad: averías, y preparación y ajustes.\n• Rendimiento: paradas menores, y velocidad reducida.\n• Calidad: defectos y retrabajos, y pérdidas de arranque.\nSe miden con el OEE = Disponibilidad × Rendimiento × Calidad."
+},
+{
+"title": "Mantenimiento autónomo (7 pasos)",
+"body": "1. Limpieza inicial (limpiar es inspeccionar). 2. Eliminar fuentes de suciedad y lugares de difícil acceso. 3. Estándares provisionales de limpieza, lubricación e inspección. 4. Inspección general (capacitación). 5. Inspección autónoma. 6. Estandarización. 7. Autogestión."
+}
+]
+},
+{
+"id": "kpi",
+"title": "Indicadores de mantenimiento (KPI)",
+"category": "Gestión",
+"summary": "MTBF, MTTR, disponibilidad, confiabilidad, OEE y metas de referencia.",
+"sections": [
+{
+"title": "Fórmulas",
+"body": "• MTBF = tiempo total de operación ÷ número de fallas.\n• MTTR = tiempo total de reparación ÷ número de fallas.\n• Disponibilidad inherente = MTBF ÷ (MTBF + MTTR).\n• Tasa de falla λ = 1 ÷ MTBF (fallas por hora).\n• Confiabilidad (fallas aleatorias) R(t) = e^(−t/MTBF).\n• OEE = Disponibilidad × Rendimiento × Calidad."
+},
+{
+"title": "Referencias",
+"body": "OEE de clase mundial: alrededor de 85 % (90 % disponibilidad × 95 % rendimiento × 99,9 % calidad). Trabajo planificado: 80 % o más del total. Cumplimiento del preventivo: 90 % o más. Backlog sano: 2 a 4 semanas de trabajo de la cuadrilla. Usa la calculadora de KPI de MecaPro para obtenerlos rápido."
+}
+]
+},
+{
+"id": "criticidad",
+"title": "Análisis de criticidad",
+"category": "Confiabilidad",
+"summary": "Clasificación A/B/C para priorizar recursos.",
+"sections": [
+{
+"title": "Método",
+"body": "Criticidad = Frecuencia de falla × Consecuencia. La consecuencia suele sumar impactos en seguridad, medio ambiente, producción, calidad y costo de reparación (cada uno en una escala, por ejemplo de 1 a 5). Ubica cada equipo en una matriz de riesgo."
+},
+{
+"title": "Uso",
+"body": "• A (alta): falla con impacto en seguridad o paro total; requiere predictivo, repuestos en sitio y análisis de causa raíz de cada falla.\n• B (media): impacto parcial; preventivo e inspecciones.\n• C (baja): correctivo planificado.\nEn MecaPro asigna la criticidad en la ficha del equipo para filtrar y priorizar."
+}
+]
+},
+{
+"id": "lubricacion",
+"title": "Lubricación",
+"category": "Componentes",
+"summary": "Viscosidad ISO VG, grasas NLGI, cantidades, intervalos y buenas prácticas.",
+"sections": [
+{
+"title": "Funciones",
+"body": "Reducir fricción y desgaste, disipar calor, proteger contra corrosión, sellar contra contaminantes y amortiguar impactos. Cerca de un tercio de las fallas prematuras de rodamientos se asocia a lubricación deficiente, y otra parte importante a la contaminación."
+},
+{
+"title": "Aceites",
+"body": "El grado ISO VG indica la viscosidad cinemática a 40 °C en cSt (ISO VG 68 ≈ 68 cSt ±10 %). Mayor carga y menor velocidad requieren mayor viscosidad. Usos típicos: hidráulicos ISO VG 32–68, reductores ISO VG 150–460, compresores ISO VG 32–100. Un cambio de viscosidad de ±10 % en el análisis es motivo de alerta."
+},
+{
+"title": "Grasas",
+"body": "La consistencia NLGI 2 es la más usada en rodamientos. NLGI 1 o 0 sirve para sistemas centralizados o bajas temperaturas; NLGI 3 para ejes verticales y altas velocidades. Nunca mezcles espesantes incompatibles (por ejemplo, complejo de litio con poliurea) sin verificar compatibilidad."
+},
+{
+"title": "Cantidad e intervalo",
+"body": "Cantidad de reengrase G (g) ≈ 0,005 × D × B (D diámetro exterior y B ancho del rodamiento, en mm). El intervalo depende de la velocidad, el tamaño y la temperatura; reduce el intervalo a la mitad por cada 15 °C sobre 70 °C. El exceso de grasa calienta el rodamiento: engrasa con el equipo en marcha (si es seguro) y deja salir el excedente. Calcúlalo en la calculadora de lubricación."
+},
+{
+"title": "Buenas prácticas",
+"body": "Almacena bajo techo y con tapa; usa recipientes y bombas identificados por lubricante; filtra el aceite nuevo (suele llegar con código ISO 4406 más sucio que el requerido); limpia las graseras antes de engrasar y registra cada lubricación en la bitácora."
+}
+]
+},
+{
+"id": "rodamientos",
+"title": "Rodamientos: montaje y análisis de fallas",
+"category": "Componentes",
+"summary": "Montaje correcto, ajustes y modos de falla según ISO 15243.",
+"sections": [
+{
+"title": "Montaje",
+"body": "• Calienta con calentador de inducción hasta unos 110 °C (máximo 120 °C); nunca con soplete.\n• Aplica la fuerza de montaje solo sobre el aro que lleva el ajuste con interferencia; no golpees a través de los elementos rodantes.\n• Ajustes típicos: aro interior giratorio con carga → interferencia (k5, k6, m5, m6); aro exterior fijo → holgura o transición (H7, J7).\n• Verifica el juego interno después del montaje en rodamientos de rodillos a rótula y cónicos."
+},
+{
+"title": "Modos de falla (ISO 15243)",
+"body": "• Fatiga (superficial y subsuperficial): descascarado; aparece al final de la vida o por sobrecarga.\n• Desgaste (abrasivo o adhesivo): contaminación o lubricación insuficiente.\n• Corrosión (por humedad o de contacto, como el falso brinelado): agua o vibración estando detenido.\n• Erosión eléctrica: estriado o acanalado por corriente de eje, común con variadores de frecuencia.\n• Deformación plástica: indentaciones por golpes en el montaje o por partículas.\n• Fractura y agrietamiento: ajustes excesivos, impactos o fatiga."
+},
+{
+"title": "Pistas en la huella",
+"body": "La huella de carga indica la dirección y el tipo de carga: centrada y uniforme es correcta; desplazada hacia un lado indica carga axial o desalineación; en todo el contorno del aro exterior indica ajuste demasiado apretado o eje ovalado."
+}
+]
+},
+{
+"id": "alineacion",
+"title": "Alineación de ejes",
+"category": "Técnicas predictivas",
+"summary": "Tipos de desalineación, métodos, tolerancias y pata coja.",
+"sections": [
+{
+"title": "Tipos",
+"body": "Paralela (offset), angular y combinada, tanto en el plano vertical como en el horizontal. La desalineación aumenta las cargas en rodamientos y sellos, el consumo de energía y la vibración en 1X y 2X, con componente axial alta."
+},
+{
+"title": "Métodos",
+"body": "Regla y galgas (aproximado), reloj comparador (borde y cara, o inverso de relojes) y láser (rápido y preciso, compensa la flecha de los soportes). Corrige siempre primero el plano vertical con lainas y después el horizontal."
+},
+{
+"title": "Tolerancias típicas (acoples flexibles cortos)",
+"body": "Desplazamiento paralelo (excelente / aceptable):\n• 600 rpm: 0,13 / 0,23 mm\n• 900 rpm: 0,08 / 0,15 mm\n• 1200 rpm: 0,06 / 0,10 mm\n• 1800 rpm: 0,05 / 0,08 mm\n• 3600 rpm: 0,03 / 0,04 mm\nAngularidad (excelente / aceptable, mm por cada 100 mm): 1800 rpm 0,03 / 0,05; 3600 rpm 0,02 / 0,03.\nUsa la tolerancia del fabricante del acople o de la máquina si es más estricta."
+},
+{
+"title": "Pata coja",
+"body": "Antes de alinear, revisa la pata coja: afloja un perno a la vez con un reloj en la pata; un movimiento mayor de 0,05 mm debe corregirse con lainas. Usa lainas de acero inoxidable limpias y no más de 3 o 4 por pata."
+}
+]
+},
+{
+"id": "vibraciones",
+"title": "Análisis de vibraciones",
+"category": "Técnicas predictivas",
+"summary": "Severidad ISO 10816/20816 y diagnóstico por frecuencias.",
+"sections": [
+{
+"title": "Magnitudes",
+"body": "Desplazamiento (µm) para bajas frecuencias y holguras; velocidad (mm/s RMS) para severidad general entre 10 y 1000 Hz; aceleración (g) para altas frecuencias, rodamientos y engranes. La severidad global se juzga con la velocidad RMS según ISO 10816-3 o ISO 20816-3."
+},
+{
+"title": "Zonas ISO 10816-3",
+"body": "Grupo 2 (15–300 kW), base rígida: A ≤ 1,4 · B ≤ 2,8 · C ≤ 4,5 · D > 4,5 mm/s.\nGrupo 2, base flexible: 2,3 · 4,5 · 7,1 mm/s.\nGrupo 1 (300 kW–50 MW), rígida: 2,3 · 4,5 · 7,1 mm/s; flexible: 3,5 · 7,1 · 11 mm/s.\nA: nueva · B: operación continua sin restricción · C: operación limitada, programar corrección · D: riesgo de daño."
+},
+{
+"title": "Diagnóstico por frecuencias",
+"body": "• Desbalance: 1X radial dominante, en fase y estable.\n• Desalineación: 1X y 2X con axial alta; desfase de 180° entre lados del acople.\n• Holgura mecánica: muchos armónicos de 1X (hasta 10X), a veces medios armónicos.\n• Rodamientos: frecuencias de defecto no sincrónicas (BPFO, BPFI, BSF, FTF) y ruido de alta frecuencia; calcúlalas con la calculadora de rodamientos.\n• Engranes: frecuencia de engrane (dientes × rpm) con bandas laterales a la velocidad del eje dañado.\n• Eléctrico: 2 × frecuencia de línea (120 Hz en redes de 60 Hz); desaparece al cortar la energía.\n• Bandas: frecuencia de la banda, menor que 1X.\n• Resonancia: amplitud muy alta en un rango de velocidad, con cambio de fase de 90° en la resonancia."
+}
+]
+},
+{
+"id": "termografia",
+"title": "Termografía",
+"category": "Técnicas predictivas",
+"summary": "Emisividad y criterios de severidad por diferencia de temperatura.",
+"sections": [
+{
+"title": "Buenas prácticas",
+"body": "Inspecciona con al menos el 40 % de carga en equipos eléctricos. Ajusta la emisividad (metales pulidos tienen emisividad baja y reflejan; usa cinta o pintura de emisividad conocida). Evita reflejos y mide perpendicular a la superficie."
+},
+{
+"title": "Criterios de severidad (NETA, eléctricos)",
+"body": "Comparando componentes similares con carga similar (ΔT):\n• 1–3 °C: posible deficiencia; investigar.\n• 4–15 °C: deficiencia probable; reparar cuando sea posible.\n• Más de 15 °C: deficiencia mayor; reparar de inmediato.\nComparando con la temperatura ambiente: 1–10 °C investigar; 11–20 °C reparar cuando sea posible; 21–40 °C vigilar hasta la corrección; más de 40 °C reparar de inmediato."
+},
+{
+"title": "Aplicaciones mecánicas",
+"body": "Rodamientos sobrecalentados, acoples desalineados (calor en el acople), trampas de vapor, aislamiento térmico dañado, intercambiadores obstruidos y bandas patinando."
+}
+]
+},
+{
+"id": "aceite",
+"title": "Análisis de aceite",
+"category": "Técnicas predictivas",
+"summary": "Qué medir, cómo muestrear y cómo interpretar los resultados.",
+"sections": [
+{
+"title": "Pruebas clave",
+"body": "• Viscosidad a 40 °C: alerta con un cambio de ±10 %.\n• Agua (Karl Fischer): en hidráulicos y turbinas se busca menos de 100–200 ppm; más de 500 ppm suele ser crítico.\n• Número ácido (TAN): oxidación del aceite.\n• Metales de desgaste por espectrometría: Fe (engranes, ejes), Cu y Sn (bronces, bujes), Al (pistones, carcasas), Cr (anillos, rodamientos), Pb (cojinetes).\n• Contaminantes: Si (polvo), Na y K (refrigerante o agua de proceso).\n• Conteo de partículas ISO 4406 y ferrografía para desgaste severo."
+},
+{
+"title": "Muestreo",
+"body": "Toma la muestra con el equipo en operación y a temperatura, siempre en el mismo punto (válvula de muestreo en zona de flujo turbulento, antes del filtro). Purga la válvula, usa frascos limpios certificados y etiqueta equipo, fecha y horas del aceite. Lo más útil es la tendencia, más que un valor aislado."
+}
+]
+},
+{
+"id": "iso4406",
+"title": "Limpieza de fluidos ISO 4406",
+"category": "Técnicas predictivas",
+"summary": "Código R4/R6/R14, objetivos típicos y control de contaminación.",
+"sections": [
+{
+"title": "El código",
+"body": "Tres números de rango para partículas ≥ 4, ≥ 6 y ≥ 14 µm(c) por mL. Cada número sube al doble de partículas que el anterior: bajar un número equivale a reducir la contaminación a la mitad. Calcúlalo en el módulo Fluidos."
+},
+{
+"title": "Objetivos orientativos",
+"body": "Usa siempre el objetivo del fabricante del componente más sensible. Valores típicos de la industria:\n• Servoválvulas: 16/14/11 o mejor.\n• Válvulas proporcionales: 17/15/12.\n• Bombas de pistones y paletas, alta presión: 17/15/12 a 18/16/13.\n• Bombas de engranes y cilindros: 19/17/14 a 20/18/15.\nEl aceite nuevo de tambor suele llegar alrededor de 20/18/15 o peor, por eso se filtra antes de usarlo."
+},
+{
+"title": "Control",
+"body": "Respiraderos desecantes con filtro, filtración fuera de línea, sellos de vástago en buen estado, llenado con unidades filtrantes y conectores rápidos limpios. Mejorar la limpieza de un sistema hidráulico puede multiplicar la vida de sus componentes."
+}
+]
+},
+{
+"id": "bombas",
+"title": "Bombas centrífugas",
+"category": "Componentes",
+"summary": "Cavitación, operación fuera del punto óptimo, sellos y empaquetaduras.",
+"sections": [
+{
+"title": "Cavitación",
+"body": "Ocurre cuando el NPSH disponible es menor que el requerido: el líquido se vaporiza en la entrada del impulsor y las burbujas implotan. Síntomas: ruido como de grava, vibración, caída de altura y picaduras en el impulsor. Soluciones: aumentar el nivel de succión, reducir pérdidas (diámetro mayor, menos codos, filtros limpios), bajar la temperatura o reducir la velocidad. Calcula el margen en el módulo Bombas."
+},
+{
+"title": "Punto de máxima eficiencia (BEP)",
+"body": "Opera entre el 70 % y el 120 % del caudal del BEP. A caudal muy bajo aparecen recirculación, calentamiento y cargas radiales altas; a caudal muy alto, cavitación y sobrecarga del motor."
+},
+{
+"title": "Sellos y empaquetaduras",
+"body": "Un sello mecánico no debe gotear visiblemente; sus fallas más comunes son el funcionamiento en seco, el desalineamiento y la contaminación de las caras. Una empaquetadura necesita goteo para refrigerarse (orientativamente 40 a 60 gotas por minuto); apretarla en exceso quema el empaque y raya la camisa."
+},
+{
+"title": "Golpe de ariete",
+"body": "El cierre brusco de válvulas o el paro de bombas genera picos de presión. Usa válvulas de cierre lento, válvulas de retención adecuadas y variadores con rampa."
+}
+]
+},
+{
+"id": "motores",
+"title": "Motores eléctricos",
+"category": "Componentes",
+"summary": "Fallas típicas, aislamiento, desbalance de tensión y variadores.",
+"sections": [
+{
+"title": "Fallas típicas",
+"body": "Rodamientos (alrededor de la mitad de las fallas), devanado del estator (aislamiento), rotor (barras rotas), eje, y problemas de alimentación. Sobrecalentamiento: cada 10 °C por encima de la temperatura nominal reduce aproximadamente a la mitad la vida del aislamiento."
+},
+{
+"title": "Resistencia de aislamiento",
+"body": "Mide con megóhmetro a la tensión de prueba adecuada (500 V para motores de baja tensión; 1000 V o más para media tensión). IEEE 43 sugiere mínimos de 5 MΩ para devanados aleatorios y 100 MΩ para devanados preformados, y un índice de polarización (R10min / R1min) de 2,0 o más. Registra la tendencia corrigiendo por temperatura."
+},
+{
+"title": "Alimentación",
+"body": "El desbalance de tensión entre fases debe ser menor al 1 %; por encima de ese valor hay que reducir la potencia del motor y no se recomienda operar por encima del 5 %. Revisa conexiones flojas con termografía."
+},
+{
+"title": "Variadores de frecuencia",
+"body": "Pueden generar corrientes de eje que dañan los rodamientos (estriado). Mitígalo con escobillas de puesta a tierra del eje, rodamientos aislados del lado no accionado y una buena puesta a tierra de alta frecuencia."
+}
+]
+},
+{
+"id": "transmisiones",
+"title": "Transmisiones: bandas, cadenas y engranes",
+"category": "Componentes",
+"summary": "Tensión, alineación, desgaste y criterios de reemplazo.",
+"sections": [
+{
+"title": "Bandas en V",
+"body": "Tensión: una deflexión de unos 1,6 mm por cada 100 mm de vano con la fuerza indicada por el fabricante. Alinea las poleas con regla o láser (error angular menor que 0,5°). Cambia el juego completo de bandas a la vez y revisa el desgaste de las ranuras con galgas. Las bandas nuevas se retensan tras 24 a 48 horas de operación."
+},
+{
+"title": "Cadenas",
+"body": "Reemplaza la cadena cuando la elongación supere el 3 % (en transmisiones de precisión, 1,5 %). Las catarinas con dientes en forma de gancho se cambian junto con la cadena. Lubrica en la zona de holgura y mantén una flecha del lado flojo de alrededor del 2 % de la distancia entre centros."
+},
+{
+"title": "Engranes",
+"body": "Revisa el patrón de contacto con tinta azul: debe estar centrado y cubrir la mayor parte del flanco. Fallas: desgaste abrasivo, picadura (pitting), rayado (scuffing) por falta de película y rotura por fatiga en la raíz. Controla el nivel y el estado del aceite, la temperatura y la vibración en la frecuencia de engrane."
+}
+]
+},
+{
+"id": "loto",
+"title": "Seguridad: bloqueo y etiquetado (LOTO)",
+"category": "Seguridad y orden",
+"summary": "Pasos para aislar energías peligrosas antes de intervenir.",
+"sections": [
+{
+"title": "Pasos",
+"body": "1. Preparar: identifica todas las fuentes de energía (eléctrica, mecánica, hidráulica, neumática, térmica, química y gravitacional).\n2. Notificar a los afectados.\n3. Apagar el equipo con el procedimiento normal.\n4. Aislar cada fuente (seccionadores, válvulas).\n5. Colocar candado y etiqueta personal en cada punto de aislamiento; cada trabajador pone su propio candado.\n6. Liberar o restringir la energía almacenada: purgar presión, bloquear piezas que puedan caer, descargar capacitores.\n7. Verificar la energía cero: intenta arrancar y mide la ausencia de tensión con un instrumento probado.\n8. Realizar el trabajo.\n9. Restablecer: retira herramientas, reinstala guardas, avisa al personal y retira los candados."
+},
+{
+"title": "Otros permisos",
+"body": "Espacios confinados (medición de atmósfera y vigía), trabajo en caliente (permiso y extintor), trabajo en alturas (arnés y punto de anclaje certificado) e izaje de cargas (plan de izaje). Usa siempre el EPP indicado en el análisis de riesgos."
+}
+]
+},
+{
+"id": "planificacion",
+"title": "Planificación y programación",
+"category": "Gestión",
+"summary": "Órdenes de trabajo, backlog y principios de planificación.",
+"sections": [
+{
+"title": "Principios",
+"body": "Un planificador separado de la ejecución; trabajo futuro (no la emergencia de hoy); paquetes de trabajo con alcance, procedimientos, repuestos, herramientas, permisos y horas estimadas; programación semanal según la capacidad de la cuadrilla; y retroalimentación de los técnicos para mejorar los planes."
+},
+{
+"title": "Priorización",
+"body": "Combina la criticidad del equipo y la urgencia de la falla: 1 emergencia (seguridad o paro), 2 urgente (menos de 48 h), 3 normal (programar en la semana), 4 oportunidad (en el próximo paro). Un backlog sano equivale a 2–4 semanas de trabajo."
+},
+{
+"title": "Orden de trabajo",
+"body": "Debe registrar el equipo, el síntoma, la causa, la acción realizada, los repuestos, las horas y el tiempo de parada. Sin esa información no se pueden calcular el MTBF ni el MTTR. En MecaPro, la bitácora de cada equipo cumple esa función."
+}
+]
+},
+{
+"id": "5s",
+"title": "5S y estándares visuales",
+"category": "Seguridad y orden",
+"summary": "Clasificar, ordenar, limpiar, estandarizar y disciplina.",
+"sections": [
+{
+"title": "Las 5S",
+"body": "• Seiri (clasificar): elimina lo innecesario con tarjetas rojas.\n• Seiton (ordenar): un lugar para cada cosa y cada cosa en su lugar; siluetas en tableros de herramientas.\n• Seiso (limpiar): limpiar es inspeccionar; detecta fugas, grietas y holguras.\n• Seiketsu (estandarizar): fotos del estándar, rutas de limpieza y lubricación, marcas en manómetros y tuercas.\n• Shitsuke (disciplina): auditorías periódicas y liderazgo visible."
+},
+{
+"title": "Controles visuales",
+"body": "Rangos verdes en manómetros y termómetros, marcas de apriete en tuercas, etiquetas de lubricante por punto, flechas de sentido de giro y de flujo, e indicadores de nivel visibles desde el pasillo."
+}
+]
+},
+{
+"id": "rca",
+"title": "Metodología de análisis de causa raíz",
+"category": "Confiabilidad",
+"summary": "Cuándo hacer un RCA, herramientas y niveles de causa.",
+"sections": [
+{
+"title": "Cuándo",
+"body": "Ante fallas con impacto en seguridad o ambiente, paros de equipos críticos, fallas repetitivas (por ejemplo, tres o más en un año) o costos que superen un umbral definido. Así se evita gastar recursos en eventos menores."
+},
+{
+"title": "Herramientas",
+"body": "5 porqués (rápido y lineal), diagrama de Ishikawa o 6M (amplitud de categorías), árbol de fallas (lógica Y/O para eventos complejos), cronología de eventos y análisis de las piezas falladas (fractografía, huellas de carga)."
+},
+{
+"title": "Niveles de causa",
+"body": "• Física: el mecanismo material (fatiga, corrosión, desgaste).\n• Humana: la decisión o acción que la originó (instalación incorrecta, sobrecarga).\n• Latente: la falla del sistema que lo permitió (procedimiento inexistente, falta de capacitación, especificación errónea). Las acciones más efectivas atacan las causas latentes."
+},
+{
+"title": "Cierre",
+"body": "Cada acción con responsable, fecha y un indicador de verificación. Revisa después de un periodo definido que la falla no se haya repetido. Usa el módulo RCA para documentarlo y exportarlo en PDF."
+}
+]
+},
+{
+"id": "torque",
+"title": "Apriete de uniones atornilladas",
+"category": "Componentes",
+"summary": "Precarga, secuencia de apriete y efecto de la lubricación.",
+"sections": [
+{
+"title": "Principios",
+"body": "Lo que importa es la precarga, no el par: solo una pequeña parte del par aplicado se convierte en tensión del perno; el resto se pierde en fricción. Por eso el factor de par K cambia mucho con la lubricación (seco ≈ 0,20; lubricado ≈ 0,18; con antiagarrotante, todavía menos). Calcula el par en el módulo Pernos."
+},
+{
+"title": "Secuencia",
+"body": "Aprieta en patrón cruzado (en estrella) y en etapas: 30 %, 60 % y 100 % del par, y una pasada final en sentido horario. En bridas con empaque, repite la pasada final hasta que no haya giro de las tuercas."
+},
+{
+"title": "Reutilización",
+"body": "No reutilices pernos de clase alta sometidos a fluencia (apriete por ángulo) ni tuercas autoblocantes. Reemplaza los pernos con roscas dañadas, corrosión o elongación visible."
+}
+]
+}
+],
+"standards": [
+{
+"code": "ISO 15",
+"title": "Rodamientos radiales: dimensiones principales",
+"area": "Rodamientos",
+"summary": "Plan general de dimensiones (d, D, B, chaflanes) por series de diámetro (8, 9, 0, 1, 2, 3, 4) y de ancho. Por eso un 6205 mide igual en cualquier marca.",
+"key": "Código de agujero: 00=10, 01=12, 02=15, 03=17 mm; desde 04, d = código × 5."
+},
+{
+"code": "ISO 355",
+"title": "Rodamientos de rodillos cónicos métricos",
+"area": "Rodamientos",
+"summary": "Dimensiones principales y sistema de designación de los rodamientos cónicos métricos (series 302, 303, 320, 322, 323…).",
+"key": ""
+},
+{
+"code": "ISO 104",
+"title": "Rodamientos axiales: dimensiones principales",
+"area": "Rodamientos",
+"summary": "Plan dimensional de los rodamientos axiales de bolas y de rodillos (series 511, 512, 513, 514, 292, 293, 294).",
+"key": ""
+},
+{
+"code": "ISO 281",
+"title": "Capacidad de carga dinámica y vida nominal",
+"area": "Rodamientos",
+"summary": "Define C, la carga equivalente P y la vida L10. Incluye la vida modificada Lnm con el factor a_ISO (lubricación, contaminación, límite de fatiga).",
+"key": "L10 = (C/P)^p · 10⁶ rev; p = 3 (bolas), 10/3 (rodillos). Lnm = a1 · a_ISO · L10."
+},
+{
+"code": "ISO 76",
+"title": "Capacidad de carga estática",
+"area": "Rodamientos",
+"summary": "Define C0 y la carga estática equivalente P0. El factor s0 = C0/P0 verifica deformación permanente.",
+"key": "s0 recomendado: ≥ 1 normal, ≥ 2 con impactos o exigencia de silencio."
+},
+{
+"code": "ISO 492",
+"title": "Tolerancias de rodamientos radiales",
+"area": "Rodamientos",
+"summary": "Clases de tolerancia dimensional y de giro: Normal (P0), 6, 5, 4 y 2 (de menos a más precisión).",
+"key": ""
+},
+{
+"code": "ISO 199",
+"title": "Tolerancias de rodamientos axiales",
+"area": "Rodamientos",
+"summary": "Clases de tolerancia para rodamientos axiales, equivalentes a ISO 492.",
+"key": ""
+},
+{
+"code": "ISO 5753-1",
+"title": "Juego interno radial",
+"area": "Rodamientos",
+"summary": "Grupos de juego radial C2, N (normal), C3, C4 y C5. El ajuste con apriete y la temperatura reducen el juego en servicio.",
+"key": ""
+},
+{
+"code": "ISO 15312",
+"title": "Velocidad de referencia térmica",
+"area": "Rodamientos",
+"summary": "Método para calcular la velocidad de referencia de un rodamiento a partir del equilibrio térmico en condiciones normalizadas.",
+"key": ""
+},
+{
+"code": "ISO 15243",
+"title": "Daños y fallas de rodamientos",
+"area": "Rodamientos",
+"summary": "Clasifica los modos de falla: fatiga (subsuperficial y superficial), desgaste, corrosión (humedad y de contacto/fretting), erosión eléctrica, deformación plástica y fractura. Base para análisis de falla.",
+"key": "Usa sus categorías en el RCA de rodamientos."
+},
+{
+"code": "ISO 113",
+"title": "Soportes de pie (plummer blocks)",
+"area": "Rodamientos",
+"summary": "Dimensiones de montaje de soportes partidos tipo SNL/SN para rodamientos de rótula y autoalineables con manguito.",
+"key": ""
+},
+{
+"code": "ISO 3228",
+"title": "Soportes para insertos de rodamientos",
+"area": "Rodamientos",
+"summary": "Dimensiones de soportes fundidos y de chapa (chumaceras UCP, UCF, UCFL, UCT) para insertos de bolas.",
+"key": ""
+},
+{
+"code": "ISO 9628",
+"title": "Insertos de rodamientos y collares excéntricos",
+"area": "Rodamientos",
+"summary": "Dimensiones de los insertos de bolas con exterior esférico y de los collares de fijación excéntricos.",
+"key": ""
+},
+{
+"code": "ISO 3290",
+"title": "Bolas para rodamientos",
+"area": "Rodamientos",
+"summary": "Dimensiones, grados de precisión (G3, G5, G10…) y requisitos de las bolas de acero y cerámica.",
+"key": ""
+},
+{
+"code": "ISO 53",
+"title": "Perfil de referencia de engranes cilíndricos",
+"area": "Engranes y transmisiones",
+"summary": "Cremallera básica normalizada que genera los dientes de evolvente.",
+"key": "α = 20°, addendum = 1·m, dedendum = 1,25·m, radio de pie ≈ 0,38·m."
+},
+{
+"code": "ISO 54",
+"title": "Módulos normalizados",
+"area": "Engranes y transmisiones",
+"summary": "Series de módulos preferentes (serie I) y secundarios (serie II) para engranes cilíndricos.",
+"key": "Serie I: 1 · 1,25 · 1,5 · 2 · 2,5 · 3 · 4 · 5 · 6 · 8 · 10 · 12 · 16 · 20 · 25 · 32 · 40 · 50."
+},
+{
+"code": "ISO 701",
+"title": "Notación internacional de engranes",
+"area": "Engranes y transmisiones",
+"summary": "Símbolos para magnitudes geométricas y de capacidad de los engranes (z, m, α, β, x, d, da, df…).",
+"key": ""
+},
+{
+"code": "ISO 1122-1",
+"title": "Vocabulario de engranes",
+"area": "Engranes y transmisiones",
+"summary": "Definiciones de términos de geometría de engranes.",
+"key": ""
+},
+{
+"code": "ISO 21771",
+"title": "Engranes cilíndricos: conceptos y geometría",
+"area": "Engranes y transmisiones",
+"summary": "Geometría completa de engranes cilíndricos de evolvente y sus pares, incluyendo desplazamiento de perfil.",
+"key": ""
+},
+{
+"code": "ISO 1328-1",
+"title": "Exactitud de engranes cilíndricos",
+"area": "Engranes y transmisiones",
+"summary": "Sistema de clasificación de exactitud de flancos (desviaciones de paso, perfil y hélice) por grados de calidad.",
+"key": ""
+},
+{
+"code": "ISO 6336 (partes 1–6)",
+"title": "Capacidad de carga de engranes rectos y helicoidales",
+"area": "Engranes y transmisiones",
+"summary": "Método de cálculo a picadura (presión de contacto) y a flexión del pie del diente, con factores de aplicación, dinámicos y de distribución de carga.",
+"key": "Factores KA, Kv, KHβ, KHα; seguridades SH y SF."
+},
+{
+"code": "ISO 9085",
+"title": "Capacidad de carga para aplicaciones industriales",
+"area": "Engranes y transmisiones",
+"summary": "Versión simplificada de ISO 6336 para engranes industriales.",
+"key": ""
+},
+{
+"code": "ISO 10300",
+"title": "Capacidad de carga de engranes cónicos",
+"area": "Engranes y transmisiones",
+"summary": "Cálculo a picadura y flexión de engranes cónicos e hipoides.",
+"key": ""
+},
+{
+"code": "ISO 23509",
+"title": "Geometría de engranes cónicos e hipoides",
+"area": "Engranes y transmisiones",
+"summary": "Definición geométrica de engranes cónicos rectos, espirales e hipoides.",
+"key": ""
+},
+{
+"code": "ISO 14635-1",
+"title": "Ensayo FZG de lubricantes",
+"area": "Engranes y transmisiones",
+"summary": "Método de ensayo de engranes para medir la capacidad de carga al rayado (scuffing) de los aceites. Se reporta como etapa de falla FZG.",
+"key": ""
+},
+{
+"code": "ISO 606",
+"title": "Cadenas de rodillos de paso corto y ruedas",
+"area": "Engranes y transmisiones",
+"summary": "Dimensiones y resistencia de cadenas series A (ANSI) y B (europeas), y perfil de dientes de las ruedas.",
+"key": ""
+},
+{
+"code": "ISO 4183",
+"title": "Poleas para bandas en V",
+"area": "Engranes y transmisiones",
+"summary": "Dimensiones de las ranuras de poleas para bandas clásicas (Z, A, B, C, D, E) y estrechas (SPZ, SPA, SPB, SPC).",
+"key": ""
+},
+{
+"code": "ISO 4184",
+"title": "Bandas en V: longitudes",
+"area": "Engranes y transmisiones",
+"summary": "Longitudes de referencia de bandas clásicas y estrechas.",
+"key": ""
+},
+{
+"code": "ISO 5296",
+"title": "Bandas sincrónicas de perfil trapezoidal",
+"area": "Engranes y transmisiones",
+"summary": "Perfiles MXL, XXL, XL, L, H, XH y XXH de bandas y poleas dentadas.",
+"key": ""
+},
+{
+"code": "ISO 13050",
+"title": "Bandas sincrónicas de perfil curvilíneo",
+"area": "Engranes y transmisiones",
+"summary": "Perfiles de diente curvos (tipo HTD/STD) en pasos de 3, 5, 8, 14 y 20 mm.",
+"key": ""
+},
+{
+"code": "ISO 14691",
+"title": "Acoplamientos flexibles de uso general",
+"area": "Engranes y transmisiones",
+"summary": "Requisitos para acoplamientos flexibles en la industria del petróleo y petroquímica (uso general).",
+"key": ""
+},
+{
+"code": "ISO 4156",
+"title": "Estriados de evolvente",
+"area": "Engranes y transmisiones",
+"summary": "Ejes y cubos estriados de flancos de evolvente: dimensiones, tolerancias y verificación.",
+"key": ""
+},
+{
+"code": "ISO 14",
+"title": "Estriados de flancos rectos",
+"area": "Engranes y transmisiones",
+"summary": "Dimensiones de ejes estriados con flancos rectos y centrado interior (series ligera y media).",
+"key": ""
+},
+{
+"code": "ISO 286-1/-2",
+"title": "Sistema ISO de límites y ajustes",
+"area": "Tolerancias y dibujo técnico",
+"summary": "Grados de tolerancia IT01 a IT18 y posiciones de agujeros (A…ZC) y ejes (a…zc). Los ajustes más usados son H7/g6, H7/h6, H7/k6, H7/p6.",
+"key": "Calcula ajustes en el módulo Ajustes ISO."
+},
+{
+"code": "ISO 2768-1",
+"title": "Tolerancias generales lineales y angulares",
+"area": "Tolerancias y dibujo técnico",
+"summary": "Tolerancias para cotas sin indicación individual, en clases f (fina), m (media), c (grosera) y v (muy grosera).",
+"key": "Consulta la tabla en Herramientas → Tolerancias generales."
+},
+{
+"code": "ISO 2768-2",
+"title": "Tolerancias geométricas generales",
+"area": "Tolerancias y dibujo técnico",
+"summary": "Rectitud, planitud, perpendicularidad, simetría y cabeceo para elementos sin tolerancia indicada; clases H, K y L.",
+"key": ""
+},
+{
+"code": "ISO 1101",
+"title": "Tolerancias geométricas (GD&T)",
+"area": "Tolerancias y dibujo técnico",
+"summary": "Símbolos e interpretación de tolerancias de forma (rectitud, planitud, redondez, cilindricidad), orientación, posición y cabeceo.",
+"key": ""
+},
+{
+"code": "ISO 5459",
+"title": "Referencias y sistemas de referencia",
+"area": "Tolerancias y dibujo técnico",
+"summary": "Cómo se definen y se usan las referencias (datums) A, B, C en las tolerancias geométricas.",
+"key": ""
+},
+{
+"code": "ISO 8015",
+"title": "Reglas fundamentales GPS",
+"area": "Tolerancias y dibujo técnico",
+"summary": "Principio de independencia: cada requisito dimensional y geométrico se cumple por separado salvo indicación (Ⓔ, Ⓜ).",
+"key": ""
+},
+{
+"code": "ISO 14405-1",
+"title": "Tolerancias dimensionales lineales",
+"area": "Tolerancias y dibujo técnico",
+"summary": "Modificadores de especificación de tamaño (dos puntos, mínimo circunscrito, máximo inscrito, etc.).",
+"key": ""
+},
+{
+"code": "ISO 21920-1/-2",
+"title": "Textura superficial (reemplaza ISO 1302 e ISO 4287)",
+"area": "Tolerancias y dibujo técnico",
+"summary": "Indicación de rugosidad en dibujos y definición de parámetros de perfil Ra, Rz, Rq, Rt.",
+"key": "Tabla Ra ↔ N en Herramientas → Rugosidad."
+},
+{
+"code": "ISO 1",
+"title": "Temperatura de referencia",
+"area": "Tolerancias y dibujo técnico",
+"summary": "Las dimensiones especificadas se refieren a 20 °C.",
+"key": ""
+},
+{
+"code": "ISO 128",
+"title": "Principios de representación en dibujo técnico",
+"area": "Tolerancias y dibujo técnico",
+"summary": "Tipos de línea, vistas, cortes y secciones.",
+"key": ""
+},
+{
+"code": "ISO 129-1",
+"title": "Acotación",
+"area": "Tolerancias y dibujo técnico",
+"summary": "Reglas generales para indicar cotas y tolerancias en dibujos.",
+"key": ""
+},
+{
+"code": "ISO 5456-2",
+"title": "Proyecciones ortogonales",
+"area": "Tolerancias y dibujo técnico",
+"summary": "Métodos del primer diedro (Europa, ISO-E) y del tercer diedro (América, ISO-A).",
+"key": ""
+},
+{
+"code": "ISO 5455",
+"title": "Escalas",
+"area": "Tolerancias y dibujo técnico",
+"summary": "Escalas recomendadas de ampliación (2:1, 5:1, 10:1…) y reducción (1:2, 1:5, 1:10…).",
+"key": ""
+},
+{
+"code": "ISO 7200",
+"title": "Cuadro de rotulación",
+"area": "Tolerancias y dibujo técnico",
+"summary": "Campos de datos del cuadro de rotulación y encabezados de documentos técnicos.",
+"key": ""
+},
+{
+"code": "ISO 6410",
+"title": "Representación de roscas",
+"area": "Tolerancias y dibujo técnico",
+"summary": "Representación convencional de roscas y piezas roscadas en dibujos.",
+"key": ""
+},
+{
+"code": "ISO 2203",
+"title": "Representación de engranes",
+"area": "Tolerancias y dibujo técnico",
+"summary": "Convenciones para dibujar engranes y tablas de datos de engranes.",
+"key": ""
+},
+{
+"code": "ISO 13715",
+"title": "Aristas de forma no definida",
+"area": "Tolerancias y dibujo técnico",
+"summary": "Indicación de rebabas, chaflanes y aristas vivas en dibujos.",
+"key": ""
+},
+{
+"code": "ISO 2553",
+"title": "Símbolos de soldadura en dibujos",
+"area": "Tolerancias y dibujo técnico",
+"summary": "Representación simbólica de uniones soldadas (línea de flecha, línea de referencia y símbolos elementales).",
+"key": ""
+},
+{
+"code": "ISO 68-1",
+"title": "Perfil básico de la rosca métrica",
+"area": "Elementos de unión y sellos",
+"summary": "Perfil triangular a 60° de la rosca métrica ISO.",
+"key": ""
+},
+{
+"code": "ISO 261",
+"title": "Roscas métricas: plan general",
+"area": "Elementos de unión y sellos",
+"summary": "Combinaciones de diámetro y paso (grueso y fino).",
+"key": "Tabla completa en Herramientas → Roscas métricas."
+},
+{
+"code": "ISO 724",
+"title": "Roscas métricas: dimensiones básicas",
+"area": "Elementos de unión y sellos",
+"summary": "Diámetros de flanco y de núcleo para cada combinación de diámetro y paso.",
+"key": ""
+},
+{
+"code": "ISO 965-1",
+"title": "Tolerancias de roscas métricas",
+"area": "Elementos de unión y sellos",
+"summary": "Clases de tolerancia de roscas; la más común es 6H (tuerca) / 6g (tornillo).",
+"key": ""
+},
+{
+"code": "ISO 898-1",
+"title": "Propiedades de pernos de acero",
+"area": "Elementos de unión y sellos",
+"summary": "Clases de resistencia 4.6, 5.6, 8.8, 9.8, 10.9 y 12.9: el primer número × 100 = Rm (MPa); el producto de ambos × 10 = Re.",
+"key": "8.8 → Rm 800 MPa, Re 640 MPa."
+},
+{
+"code": "ISO 898-2",
+"title": "Propiedades de tuercas",
+"area": "Elementos de unión y sellos",
+"summary": "Clases de tuercas 5, 6, 8, 10 y 12 compatibles con las clases de pernos.",
+"key": ""
+},
+{
+"code": "ISO 3506-1",
+"title": "Pernos de acero inoxidable",
+"area": "Elementos de unión y sellos",
+"summary": "Grupos A2 (304) y A4 (316) con clases 50, 70 y 80.",
+"key": "A2-70: Rm 700 MPa."
+},
+{
+"code": "ISO 4014 / 4017",
+"title": "Pernos hexagonales",
+"area": "Elementos de unión y sellos",
+"summary": "Pernos de cabeza hexagonal con rosca parcial (4014) y total (4017).",
+"key": ""
+},
+{
+"code": "ISO 4032",
+"title": "Tuercas hexagonales tipo 1",
+"area": "Elementos de unión y sellos",
+"summary": "Dimensiones de tuercas hexagonales normales (entrecaras s).",
+"key": ""
+},
+{
+"code": "ISO 4762",
+"title": "Tornillos Allen de cabeza cilíndrica",
+"area": "Elementos de unión y sellos",
+"summary": "Tornillos de cabeza cilíndrica con hexágono interior.",
+"key": ""
+},
+{
+"code": "ISO 7089 / 7090",
+"title": "Arandelas planas",
+"area": "Elementos de unión y sellos",
+"summary": "Arandelas planas normales, sin y con chaflán.",
+"key": ""
+},
+{
+"code": "ISO 16047",
+"title": "Ensayo par-tensión",
+"area": "Elementos de unión y sellos",
+"summary": "Determina los coeficientes de fricción en la rosca y bajo la cabeza para definir el par de apriete correcto.",
+"key": ""
+},
+{
+"code": "ISO 2338 / 8734",
+"title": "Pasadores cilíndricos",
+"area": "Elementos de unión y sellos",
+"summary": "Pasadores de acero sin templar (2338) y templados (8734).",
+"key": ""
+},
+{
+"code": "ISO 773",
+"title": "Chavetas paralelas",
+"area": "Elementos de unión y sellos",
+"summary": "Dimensiones de chavetas y chaveteros paralelos según el diámetro del eje (equivalente a DIN 6885).",
+"key": ""
+},
+{
+"code": "ISO 3601-1",
+"title": "Juntas tóricas (O-rings)",
+"area": "Elementos de unión y sellos",
+"summary": "Diámetros interiores, secciones y tolerancias de juntas tóricas para aplicaciones generales.",
+"key": ""
+},
+{
+"code": "ISO 6194-1",
+"title": "Retenes radiales para ejes",
+"area": "Elementos de unión y sellos",
+"summary": "Dimensiones nominales y tolerancias de retenedores (sellos de labio) para ejes giratorios.",
+"key": ""
+},
+{
+"code": "ISO 228-1",
+"title": "Roscas de tubería G (BSPP)",
+"area": "Elementos de unión y sellos",
+"summary": "Roscas de tubería cilíndricas sin estanqueidad en la rosca (la estanqueidad la da una junta).",
+"key": ""
+},
+{
+"code": "ISO 7-1",
+"title": "Roscas de tubería R / Rp (BSPT)",
+"area": "Elementos de unión y sellos",
+"summary": "Roscas de tubería con estanqueidad en la rosca (cónica R con interna cilíndrica Rp o cónica Rc).",
+"key": ""
+},
+{
+"code": "ISO 3448",
+"title": "Grados de viscosidad ISO VG",
+"area": "Lubricación y análisis de aceite",
+"summary": "Clasifica los aceites industriales por su viscosidad cinemática a 40 °C (±10 % del valor nominal).",
+"key": "Grados: 2 · 3 · 5 · 7 · 10 · 15 · 22 · 32 · 46 · 68 · 100 · 150 · 220 · 320 · 460 · 680 · 1000 · 1500…"
+},
+{
+"code": "ISO 6743",
+"title": "Clasificación de lubricantes",
+"area": "Lubricación y análisis de aceite",
+"summary": "Familias por aplicación: H (hidráulicos), C (engranes), D (compresores), T (turbinas), X (grasas), etc.",
+"key": ""
+},
+{
+"code": "ISO 12925-1",
+"title": "Lubricantes para engranes industriales cerrados",
+"area": "Lubricación y análisis de aceite",
+"summary": "Especificación de aceites para engranes tipo CKB, CKC, CKD, CKE, CKS y CKT.",
+"key": ""
+},
+{
+"code": "ISO 11158",
+"title": "Fluidos hidráulicos minerales",
+"area": "Lubricación y análisis de aceite",
+"summary": "Requisitos de los aceites hidráulicos HH, HL, HM (antidesgaste), HR, HV (alto índice de viscosidad) y HG.",
+"key": ""
+},
+{
+"code": "ISO 15380",
+"title": "Fluidos hidráulicos biodegradables",
+"area": "Lubricación y análisis de aceite",
+"summary": "Clases HETG, HEPG, HEES y HEPR para equipos en zonas ambientalmente sensibles.",
+"key": ""
+},
+{
+"code": "ISO 6743-9",
+"title": "Clasificación de grasas",
+"area": "Lubricación y análisis de aceite",
+"summary": "Código de grasas por temperatura de servicio, resistencia al agua, carga y consistencia NLGI.",
+"key": ""
+},
+{
+"code": "ISO 2137",
+"title": "Penetración de grasas",
+"area": "Lubricación y análisis de aceite",
+"summary": "Método del cono para medir la consistencia; base de los grados NLGI 000 a 6.",
+"key": "Rodamientos en general: NLGI 2; centralizados: 0–1."
+},
+{
+"code": "ISO 3104",
+"title": "Viscosidad cinemática",
+"area": "Lubricación y análisis de aceite",
+"summary": "Medición de la viscosidad cinemática con viscosímetros capilares de vidrio.",
+"key": ""
+},
+{
+"code": "ISO 2909",
+"title": "Índice de viscosidad",
+"area": "Lubricación y análisis de aceite",
+"summary": "Cálculo del índice de viscosidad (VI) a partir de las viscosidades a 40 °C y 100 °C.",
+"key": ""
+},
+{
+"code": "ISO 4406",
+"title": "Código de limpieza de fluidos",
+"area": "Lubricación y análisis de aceite",
+"summary": "Expresa el nivel de contaminación sólida con tres números para partículas ≥ 4, ≥ 6 y ≥ 14 µm(c) por mL.",
+"key": "Objetivos típicos en Herramientas → Limpieza objetivo."
+},
+{
+"code": "ISO 11171",
+"title": "Calibración de contadores de partículas",
+"area": "Lubricación y análisis de aceite",
+"summary": "Calibración de contadores automáticos de partículas por oscurecimiento de luz (µm(c)).",
+"key": ""
+},
+{
+"code": "ISO 11500",
+"title": "Conteo automático de partículas",
+"area": "Lubricación y análisis de aceite",
+"summary": "Método de conteo de partículas en fluidos hidráulicos por extinción de luz.",
+"key": ""
+},
+{
+"code": "ISO 4407",
+"title": "Conteo de partículas por microscopio",
+"area": "Lubricación y análisis de aceite",
+"summary": "Determinación de la contaminación por filtrado de membrana y conteo al microscopio.",
+"key": ""
+},
+{
+"code": "ISO 16889",
+"title": "Filtros hidráulicos: ensayo multipaso",
+"area": "Lubricación y análisis de aceite",
+"summary": "Determina la relación de filtración β y la capacidad de retención de suciedad.",
+"key": "β_x(c) = 1000 → 99,9 % de eficiencia para partículas ≥ x µm."
+},
+{
+"code": "ISO 4021",
+"title": "Toma de muestras de líquido en líneas",
+"area": "Lubricación y análisis de aceite",
+"summary": "Cómo extraer muestras representativas de fluidos en circuitos en funcionamiento.",
+"key": ""
+},
+{
+"code": "ISO 6614",
+"title": "Separación de agua (demulsibilidad)",
+"area": "Lubricación y análisis de aceite",
+"summary": "Capacidad del aceite para separarse del agua.",
+"key": ""
+},
+{
+"code": "ISO 6247",
+"title": "Tendencia a la espuma",
+"area": "Lubricación y análisis de aceite",
+"summary": "Formación y estabilidad de espuma en aceites lubricantes.",
+"key": ""
+},
+{
+"code": "ISO 6618",
+"title": "Número ácido (TAN)",
+"area": "Lubricación y análisis de aceite",
+"summary": "Medición del número ácido por titulación con indicador de color; indica oxidación del aceite.",
+"key": ""
+},
+{
+"code": "ISO 12937",
+"title": "Agua por Karl Fischer",
+"area": "Lubricación y análisis de aceite",
+"summary": "Contenido de agua en productos de petróleo por titulación culombimétrica (ppm).",
+"key": ""
+},
+{
+"code": "ISO 18436-4/-5",
+"title": "Certificación de analistas de lubricantes",
+"area": "Lubricación y análisis de aceite",
+"summary": "Requisitos para personal de análisis de lubricantes en campo y laboratorio.",
+"key": ""
+},
+{
+"code": "ISO 20816-1/-3",
+"title": "Evaluación de vibración de máquinas",
+"area": "Vibraciones y monitoreo de condición",
+"summary": "Reemplaza a ISO 10816 e ISO 7919. Zonas A (nueva), B (aceptable), C (insatisfactoria) y D (peligrosa) según el tipo y potencia de la máquina.",
+"key": "Úsala en el módulo Vibraciones."
+},
+{
+"code": "ISO 10816-3",
+"title": "Vibración de máquinas industriales > 15 kW (anterior)",
+"area": "Vibraciones y monitoreo de condición",
+"summary": "Criterios de severidad en velocidad RMS para grupos 1 y 2 con fundación rígida o flexible. Aún muy usada en la práctica.",
+"key": ""
+},
+{
+"code": "ISO 10816-7",
+"title": "Vibración de bombas rotodinámicas",
+"area": "Vibraciones y monitoreo de condición",
+"summary": "Límites de vibración para bombas industriales por categoría y potencia.",
+"key": ""
+},
+{
+"code": "ISO 21940-11",
+"title": "Balanceo de rotores rígidos (antes ISO 1940-1)",
+"area": "Vibraciones y monitoreo de condición",
+"summary": "Grados de calidad de balanceo G y cálculo del desbalance residual permisible.",
+"key": "U_per (g·mm) = 9549 · G · m(kg) / n(rpm). Calculadora en Herramientas."
+},
+{
+"code": "ISO 14694",
+"title": "Ventiladores: balanceo y vibración",
+"area": "Vibraciones y monitoreo de condición",
+"summary": "Categorías de aplicación BV-1 a BV-5 con grados de balanceo y límites de vibración.",
+"key": ""
+},
+{
+"code": "ISO 13373-1/-2/-3",
+"title": "Monitoreo de vibraciones",
+"area": "Vibraciones y monitoreo de condición",
+"summary": "Procedimientos de medición, procesamiento de señales (FFT, envolvente) y diagnóstico de fallas típicas.",
+"key": ""
+},
+{
+"code": "ISO 13372",
+"title": "Monitoreo de condición: vocabulario",
+"area": "Vibraciones y monitoreo de condición",
+"summary": "Términos de monitoreo de condición y diagnóstico de máquinas.",
+"key": ""
+},
+{
+"code": "ISO 17359",
+"title": "Monitoreo de condición: guía general",
+"area": "Vibraciones y monitoreo de condición",
+"summary": "Cómo establecer un programa de monitoreo de condición: selección de técnicas, alarmas y acciones.",
+"key": ""
+},
+{
+"code": "ISO 13379-1",
+"title": "Diagnóstico de máquinas",
+"area": "Vibraciones y monitoreo de condición",
+"summary": "Interpretación de datos y técnicas de diagnóstico (basadas en síntomas y en modelos).",
+"key": ""
+},
+{
+"code": "ISO 13381-1",
+"title": "Pronóstico",
+"area": "Vibraciones y monitoreo de condición",
+"summary": "Estimación de la vida útil remanente (RUL) a partir de datos de condición.",
+"key": ""
+},
+{
+"code": "ISO 18436-2",
+"title": "Certificación de analistas de vibraciones",
+"area": "Vibraciones y monitoreo de condición",
+"summary": "Categorías I a IV de competencia en análisis de vibraciones.",
+"key": ""
+},
+{
+"code": "ISO 18434-1",
+"title": "Termografía en monitoreo de condición",
+"area": "Vibraciones y monitoreo de condición",
+"summary": "Uso de termografía infrarroja para detectar fallas mecánicas y eléctricas.",
+"key": ""
+},
+{
+"code": "ISO 29821",
+"title": "Ultrasonido en monitoreo de condición",
+"area": "Vibraciones y monitoreo de condición",
+"summary": "Aplicación del ultrasonido aéreo y estructural: fugas, lubricación de rodamientos, descargas eléctricas.",
+"key": ""
+},
+{
+"code": "ISO 2954",
+"title": "Instrumentos para severidad de vibración",
+"area": "Vibraciones y monitoreo de condición",
+"summary": "Requisitos de los instrumentos que miden la velocidad de vibración RMS (10–1000 Hz).",
+"key": ""
+},
+{
+"code": "ISO 55000/55001/55002",
+"title": "Gestión de activos",
+"area": "Gestión del mantenimiento y activos",
+"summary": "Visión general, requisitos de un sistema de gestión de activos y guía de aplicación: alinea el mantenimiento con el valor del negocio durante todo el ciclo de vida.",
+"key": ""
+},
+{
+"code": "ISO 14224",
+"title": "Datos de confiabilidad y mantenimiento",
+"area": "Gestión del mantenimiento y activos",
+"summary": "Taxonomía de equipos (planta → sistema → equipo → componente), modos de falla, causas y mecanismos estandarizados. Base para calcular MTBF y comparar plantas.",
+"key": "Útil para clasificar fallas en tus órdenes de trabajo."
+},
+{
+"code": "EN 13306",
+"title": "Terminología de mantenimiento",
+"area": "Gestión del mantenimiento y activos",
+"summary": "Definiciones de mantenimiento preventivo, correctivo, predictivo, basado en condición, disponibilidad, confiabilidad, etc.",
+"key": ""
+},
+{
+"code": "EN 15341",
+"title": "Indicadores de mantenimiento (KPI)",
+"area": "Gestión del mantenimiento y activos",
+"summary": "Más de 70 indicadores económicos, técnicos y organizacionales de mantenimiento.",
+"key": ""
+},
+{
+"code": "EN 17007",
+"title": "Procesos de mantenimiento",
+"area": "Gestión del mantenimiento y activos",
+"summary": "Modelo de procesos de mantenimiento y sus indicadores asociados.",
+"key": ""
+},
+{
+"code": "ISO 22400-2",
+"title": "KPI de operaciones de manufactura",
+"area": "Gestión del mantenimiento y activos",
+"summary": "Define indicadores como OEE, disponibilidad, efectividad y tasa de calidad.",
+"key": ""
+},
+{
+"code": "IEC 60300-3-11",
+"title": "Mantenimiento centrado en la confiabilidad (RCM)",
+"area": "Gestión del mantenimiento y activos",
+"summary": "Guía para aplicar RCM: funciones, fallas funcionales, modos y consecuencias, y tareas.",
+"key": ""
+},
+{
+"code": "SAE JA1011 / JA1012",
+"title": "Criterios de evaluación de RCM",
+"area": "Gestión del mantenimiento y activos",
+"summary": "Las siete preguntas que debe responder un proceso para llamarse RCM (norma SAE, complementaria a IEC).",
+"key": ""
+},
+{
+"code": "IEC 60812",
+"title": "Análisis de modos de falla y efectos (AMEF/FMEA)",
+"area": "Gestión del mantenimiento y activos",
+"summary": "Método para AMEF y AMEFC, con criterios de severidad, ocurrencia y detección.",
+"key": ""
+},
+{
+"code": "IEC 61025",
+"title": "Análisis de árbol de fallas",
+"area": "Gestión del mantenimiento y activos",
+"summary": "Construcción y evaluación de árboles de fallas (FTA).",
+"key": ""
+},
+{
+"code": "IEC 61078",
+"title": "Diagramas de bloques de confiabilidad",
+"area": "Gestión del mantenimiento y activos",
+"summary": "Modelado de la confiabilidad de sistemas en serie, paralelo y redundancias.",
+"key": ""
+},
+{
+"code": "ISO 31000",
+"title": "Gestión de riesgos",
+"area": "Gestión del mantenimiento y activos",
+"summary": "Principios y proceso de gestión de riesgos aplicables a cualquier organización.",
+"key": ""
+},
+{
+"code": "IEC 31010",
+"title": "Técnicas de evaluación de riesgos",
+"area": "Gestión del mantenimiento y activos",
+"summary": "Catálogo de técnicas: HAZOP, AMEF, árbol de fallas, bow-tie, matriz de riesgo, etc.",
+"key": ""
+},
+{
+"code": "ISO 9001",
+"title": "Gestión de la calidad",
+"area": "Gestión del mantenimiento y activos",
+"summary": "Requisitos de un sistema de gestión de la calidad; incluye el control de equipos de medición y la infraestructura.",
+"key": ""
+},
+{
+"code": "ISO 14001",
+"title": "Gestión ambiental",
+"area": "Gestión del mantenimiento y activos",
+"summary": "Requisitos de un sistema de gestión ambiental (residuos de aceite, derrames, emisiones).",
+"key": ""
+},
+{
+"code": "ISO 45001",
+"title": "Seguridad y salud en el trabajo",
+"area": "Gestión del mantenimiento y activos",
+"summary": "Requisitos de un sistema de gestión de SST: identificación de peligros, controles y participación.",
+"key": ""
+},
+{
+"code": "ISO 50001",
+"title": "Gestión de la energía",
+"area": "Gestión del mantenimiento y activos",
+"summary": "Sistema de gestión para mejorar el desempeño energético (motores, aire comprimido, bombeo).",
+"key": ""
+},
+{
+"code": "ISO 12100",
+"title": "Seguridad de máquinas: evaluación y reducción de riesgos",
+"area": "Seguridad de máquinas",
+"summary": "Norma base: identificar peligros, estimar y evaluar riesgos, y reducirlos con diseño seguro, protecciones e información.",
+"key": ""
+},
+{
+"code": "ISO 13849-1",
+"title": "Sistemas de mando relativos a la seguridad",
+"area": "Seguridad de máquinas",
+"summary": "Nivel de desempeño PL a–e según categoría de arquitectura, MTTFd, cobertura de diagnóstico y fallas de causa común.",
+"key": ""
+},
+{
+"code": "ISO 13850",
+"title": "Parada de emergencia",
+"area": "Seguridad de máquinas",
+"summary": "Principios de diseño de la función de parada de emergencia (categorías 0 y 1).",
+"key": ""
+},
+{
+"code": "ISO 13857",
+"title": "Distancias de seguridad",
+"area": "Seguridad de máquinas",
+"summary": "Distancias para impedir alcanzar zonas peligrosas con miembros superiores e inferiores.",
+"key": ""
+},
+{
+"code": "ISO 14118",
+"title": "Prevención de puesta en marcha inesperada",
+"area": "Seguridad de máquinas",
+"summary": "Aislamiento y disipación de energías; base técnica de los procedimientos de bloqueo y etiquetado (LOTO).",
+"key": ""
+},
+{
+"code": "ISO 14119",
+"title": "Dispositivos de enclavamiento de resguardos",
+"area": "Seguridad de máquinas",
+"summary": "Diseño y selección de enclavamientos para resguardos móviles.",
+"key": ""
+},
+{
+"code": "ISO 14120",
+"title": "Resguardos",
+"area": "Seguridad de máquinas",
+"summary": "Requisitos generales de diseño y construcción de resguardos fijos y móviles.",
+"key": ""
+},
+{
+"code": "ISO 7010",
+"title": "Señales de seguridad",
+"area": "Seguridad de máquinas",
+"summary": "Señales gráficas registradas de prohibición, obligación, advertencia, salvamento y contra incendios.",
+"key": ""
+},
+{
+"code": "IEC 60204-1",
+"title": "Equipo eléctrico de máquinas",
+"area": "Seguridad de máquinas",
+"summary": "Requisitos del equipo eléctrico: seccionamiento, protección, mandos y paro de emergencia.",
+"key": ""
+},
+{
+"code": "ISO 1219-1/-2",
+"title": "Símbolos y circuitos de potencia fluida",
+"area": "Hidráulica y neumática",
+"summary": "Símbolos gráficos de bombas, válvulas, actuadores y su representación en esquemas.",
+"key": ""
+},
+{
+"code": "ISO 4413",
+"title": "Hidráulica: reglas de seguridad",
+"area": "Hidráulica y neumática",
+"summary": "Requisitos generales y de seguridad de sistemas hidráulicos y sus componentes.",
+"key": ""
+},
+{
+"code": "ISO 4414",
+"title": "Neumática: reglas de seguridad",
+"area": "Hidráulica y neumática",
+"summary": "Requisitos generales y de seguridad de sistemas neumáticos.",
+"key": ""
+},
+{
+"code": "ISO 4401",
+"title": "Superficies de montaje de válvulas",
+"area": "Hidráulica y neumática",
+"summary": "Patrones de montaje de electroválvulas direccionales (tamaños 02, 03, 05, 07, 08, 10; conocidos como CETOP/NG).",
+"key": ""
+},
+{
+"code": "ISO 6020 / 6022",
+"title": "Cilindros hidráulicos: montaje",
+"area": "Hidráulica y neumática",
+"summary": "Dimensiones de montaje de cilindros de 160 y 250 bar para intercambiabilidad.",
+"key": ""
+},
+{
+"code": "ISO 15552",
+"title": "Cilindros neumáticos",
+"area": "Hidráulica y neumática",
+"summary": "Dimensiones de montaje de cilindros neumáticos de 32 a 320 mm (antes ISO 6431).",
+"key": ""
+},
+{
+"code": "ISO 8573-1",
+"title": "Calidad del aire comprimido",
+"area": "Hidráulica y neumática",
+"summary": "Clases de pureza para partículas, agua y aceite, expresadas como [A:B:C].",
+"key": "Ejemplo: 1.4.1 para aire de instrumentos exigente."
+},
+{
+"code": "ISO 1179 / 6149",
+"title": "Conexiones roscadas hidráulicas",
+"area": "Hidráulica y neumática",
+"summary": "Puertos y conexiones con rosca G (1179) y métrica con O-ring (6149).",
+"key": ""
+},
+{
+"code": "ISO 8434-1",
+"title": "Conexiones para tubo de 24°",
+"area": "Hidráulica y neumática",
+"summary": "Racores de anillo cortante y cono de 24° (antes DIN 2353).",
+"key": ""
+},
+{
+"code": "ISO 18752",
+"title": "Mangueras hidráulicas",
+"area": "Hidráulica y neumática",
+"summary": "Clasificación de mangueras por clase de presión y grado de resistencia a impulsos.",
+"key": ""
+},
+{
+"code": "ISO 10771-1",
+"title": "Fatiga de componentes hidráulicos a presión",
+"area": "Hidráulica y neumática",
+"summary": "Método de ensayo de presión cíclica para componentes hidráulicos.",
+"key": ""
+},
+{
+"code": "ISO 9906",
+"title": "Ensayos de aceptación de bombas rotodinámicas",
+"area": "Bombas, compresores y ventiladores",
+"summary": "Grados de aceptación 1B, 1E, 1U, 2B, 2U y 3B para caudal, altura, potencia y eficiencia.",
+"key": ""
+},
+{
+"code": "ISO 5199",
+"title": "Bombas centrífugas clase II",
+"area": "Bombas, compresores y ventiladores",
+"summary": "Especificaciones técnicas de bombas centrífugas para procesos químicos e industriales.",
+"key": ""
+},
+{
+"code": "ISO 2858",
+"title": "Bombas de succión axial 16 bar",
+"area": "Bombas, compresores y ventiladores",
+"summary": "Designación, punto nominal y dimensiones para intercambiabilidad de bombas de proceso.",
+"key": ""
+},
+{
+"code": "ISO 13709 (API 610)",
+"title": "Bombas centrífugas para petróleo y petroquímica",
+"area": "Bombas, compresores y ventiladores",
+"summary": "Requisitos para bombas centrífugas de servicio pesado (tipos OH, BB, VS).",
+"key": ""
+},
+{
+"code": "ISO 21049 (API 682)",
+"title": "Sistemas de sellado de ejes de bombas",
+"area": "Bombas, compresores y ventiladores",
+"summary": "Sellos mecánicos y planes de flushing (Plan 11, 21, 32, 52, 53…).",
+"key": ""
+},
+{
+"code": "ISO 1217",
+"title": "Compresores de desplazamiento: ensayos",
+"area": "Bombas, compresores y ventiladores",
+"summary": "Métodos de ensayo de aceptación de caudal y potencia específica de compresores.",
+"key": ""
+},
+{
+"code": "ISO 5801",
+"title": "Ventiladores: ensayos de desempeño",
+"area": "Bombas, compresores y ventiladores",
+"summary": "Ensayos de rendimiento de ventiladores con conductos normalizados.",
+"key": ""
+},
+{
+"code": "ISO 12759",
+"title": "Ventiladores: eficiencia",
+"area": "Bombas, compresores y ventiladores",
+"summary": "Clasificación de eficiencia de ventiladores (grados FMEG).",
+"key": ""
+},
+{
+"code": "IEC 60034-1",
+"title": "Máquinas eléctricas rotativas: características",
+"area": "Motores eléctricos (IEC)",
+"summary": "Valores nominales, servicios S1–S10, clases térmicas (B, F, H) y tolerancias.",
+"key": ""
+},
+{
+"code": "IEC 60034-30-1",
+"title": "Clases de eficiencia de motores",
+"area": "Motores eléctricos (IEC)",
+"summary": "Clases IE1 (estándar), IE2 (alta), IE3 (premium), IE4 (súper premium) e IE5.",
+"key": ""
+},
+{
+"code": "IEC 60072-1",
+"title": "Dimensiones y potencias de motores",
+"area": "Motores eléctricos (IEC)",
+"summary": "Tamaños de carcasa (altura de eje 56 a 400 mm), diámetros de eje y bridas.",
+"key": ""
+},
+{
+"code": "IEC 60034-14",
+"title": "Vibración de motores",
+"area": "Motores eléctricos (IEC)",
+"summary": "Límites de vibración de motores en banco de pruebas, grados A (normal) y B (especial).",
+"key": ""
+},
+{
+"code": "IEC 60034-5",
+"title": "Grados de protección de motores",
+"area": "Motores eléctricos (IEC)",
+"summary": "Códigos IP aplicados a máquinas rotativas (IP55, IP56, IP65…).",
+"key": ""
+},
+{
+"code": "IEC 60529",
+"title": "Grados de protección IP",
+"area": "Motores eléctricos (IEC)",
+"summary": "Protección contra sólidos (primer dígito) y agua (segundo dígito).",
+"key": "Tabla en Herramientas → Grados IP."
+},
+{
+"code": "IEC 60034-6",
+"title": "Métodos de refrigeración (IC)",
+"area": "Motores eléctricos (IEC)",
+"summary": "Códigos de refrigeración IC411 (autoventilado), IC416 (ventilación forzada), etc.",
+"key": ""
+},
+{
+"code": "IEC 60034-7",
+"title": "Formas constructivas (IM)",
+"area": "Motores eléctricos (IEC)",
+"summary": "Códigos de montaje IM B3 (patas), IM B5 (brida), IM B35, IM V1…",
+"key": ""
+},
+{
+"code": "ISO 4063",
+"title": "Procesos de soldadura: números de referencia",
+"area": "Soldadura y ensayos no destructivos",
+"summary": "Numeración de procesos.",
+"key": "111 SMAW (electrodo) · 135 MAG · 131 MIG · 141 TIG · 121 arco sumergido."
+},
+{
+"code": "ISO 6947",
+"title": "Posiciones de soldadura",
+"area": "Soldadura y ensayos no destructivos",
+"summary": "PA (plana), PB (horizontal en ángulo), PC (horizontal), PD, PE (sobre cabeza), PF (vertical ascendente), PG (vertical descendente).",
+"key": ""
+},
+{
+"code": "ISO 5817",
+"title": "Niveles de calidad de soldaduras de acero",
+"area": "Soldadura y ensayos no destructivos",
+"summary": "Límites de imperfecciones (porosidad, socavado, falta de fusión…) para niveles B (exigente), C (intermedio) y D (moderado).",
+"key": ""
+},
+{
+"code": "ISO 9606-1",
+"title": "Calificación de soldadores",
+"area": "Soldadura y ensayos no destructivos",
+"summary": "Prueba de calificación de soldadores para aceros.",
+"key": ""
+},
+{
+"code": "ISO 15614-1",
+"title": "Calificación de procedimientos de soldadura",
+"area": "Soldadura y ensayos no destructivos",
+"summary": "Ensayo de procedimiento (WPQR) para aceros y níquel.",
+"key": ""
+},
+{
+"code": "ISO 3834",
+"title": "Requisitos de calidad para soldadura",
+"area": "Soldadura y ensayos no destructivos",
+"summary": "Requisitos completos, normales o elementales para empresas que sueldan.",
+"key": ""
+},
+{
+"code": "ISO 17637",
+"title": "Inspección visual de soldaduras",
+"area": "Soldadura y ensayos no destructivos",
+"summary": "Ensayo visual de uniones soldadas por fusión.",
+"key": ""
+},
+{
+"code": "ISO 3452-1",
+"title": "Líquidos penetrantes",
+"area": "Soldadura y ensayos no destructivos",
+"summary": "Principios del ensayo por líquidos penetrantes para detectar discontinuidades superficiales.",
+"key": ""
+},
+{
+"code": "ISO 9934-1",
+"title": "Partículas magnéticas",
+"area": "Soldadura y ensayos no destructivos",
+"summary": "Detección de discontinuidades superficiales y subsuperficiales en materiales ferromagnéticos.",
+"key": ""
+},
+{
+"code": "ISO 17640",
+"title": "Ultrasonido de soldaduras",
+"area": "Soldadura y ensayos no destructivos",
+"summary": "Técnicas, niveles de ensayo y evaluación por ultrasonido de uniones soldadas.",
+"key": ""
+},
+{
+"code": "ISO 17636",
+"title": "Radiografía de soldaduras",
+"area": "Soldadura y ensayos no destructivos",
+"summary": "Ensayo radiográfico con película o detectores digitales.",
+"key": ""
+},
+{
+"code": "ISO 9712",
+"title": "Calificación de personal de END",
+"area": "Soldadura y ensayos no destructivos",
+"summary": "Niveles 1, 2 y 3 de certificación de inspectores de ensayos no destructivos.",
+"key": ""
+},
+{
+"code": "ISO 6892-1",
+"title": "Ensayo de tracción",
+"area": "Materiales y ensayos mecánicos",
+"summary": "Determinación de Rm, Rp0,2, alargamiento y estricción a temperatura ambiente.",
+"key": ""
+},
+{
+"code": "ISO 6506-1",
+"title": "Dureza Brinell",
+"area": "Materiales y ensayos mecánicos",
+"summary": "Ensayo con bola de carburo (HBW).",
+"key": ""
+},
+{
+"code": "ISO 6507-1",
+"title": "Dureza Vickers",
+"area": "Materiales y ensayos mecánicos",
+"summary": "Ensayo con pirámide de diamante (HV).",
+"key": ""
+},
+{
+"code": "ISO 6508-1",
+"title": "Dureza Rockwell",
+"area": "Materiales y ensayos mecánicos",
+"summary": "Escalas HRC, HRB y otras.",
+"key": ""
+},
+{
+"code": "ISO 18265",
+"title": "Conversión de durezas",
+"area": "Materiales y ensayos mecánicos",
+"summary": "Tablas de conversión entre durezas y resistencia a tracción aproximada para aceros.",
+"key": ""
+},
+{
+"code": "ISO 148-1",
+"title": "Ensayo de impacto Charpy",
+"area": "Materiales y ensayos mecánicos",
+"summary": "Energía absorbida con probeta entallada en V o U; tenacidad a baja temperatura.",
+"key": ""
+},
+{
+"code": "ISO 683",
+"title": "Aceros para temple y revenido",
+"area": "Materiales y ensayos mecánicos",
+"summary": "Aceros de construcción de máquinas como C45, 42CrMo4 y 34CrNiMo6.",
+"key": ""
+},
+{
+"code": "ISO 630-2",
+"title": "Aceros estructurales",
+"area": "Materiales y ensayos mecánicos",
+"summary": "Aceros S235, S275, S355 y S450 para estructuras.",
+"key": ""
+},
+{
+"code": "ISO 4957",
+"title": "Aceros para herramientas",
+"area": "Materiales y ensayos mecánicos",
+"summary": "Aceros para trabajo en frío, en caliente y rápidos (HS).",
+"key": ""
+},
+{
+"code": "ISO 15510",
+"title": "Aceros inoxidables: composición",
+"area": "Materiales y ensayos mecánicos",
+"summary": "Composición química de aceros inoxidables austeníticos, ferríticos, martensíticos y dúplex.",
+"key": ""
+},
+{
+"code": "ISO 185",
+"title": "Fundición gris",
+"area": "Materiales y ensayos mecánicos",
+"summary": "Clasificación de fundiciones grises por resistencia (ISO 185/JL/250…).",
+"key": ""
+},
+{
+"code": "ISO 1083",
+"title": "Fundición nodular",
+"area": "Materiales y ensayos mecánicos",
+"summary": "Fundiciones de grafito esferoidal (400-15, 500-7, 600-3…).",
+"key": ""
+},
+{
+"code": "ISO 209",
+"title": "Aluminio y aleaciones: composición",
+"area": "Materiales y ensayos mecánicos",
+"summary": "Composición química de aluminio forjado (series 1xxx a 7xxx).",
+"key": ""
+},
+{
+"code": "ISO 1043-1",
+"title": "Plásticos: símbolos",
+"area": "Materiales y ensayos mecánicos",
+"summary": "Abreviaturas de polímeros: PA, POM, PTFE, UHMW-PE, PEEK…",
+"key": ""
+},
+{
+"code": "ISO 12944",
+"title": "Protección de acero con pinturas",
+"area": "Corrosión y recubrimientos",
+"summary": "Categorías de corrosividad C1 a CX e Im1–Im4, sistemas de pintura y durabilidad (baja, media, alta, muy alta).",
+"key": "Tabla en Herramientas → Corrosividad."
+},
+{
+"code": "ISO 8501-1",
+"title": "Grados de preparación de superficie",
+"area": "Corrosión y recubrimientos",
+"summary": "Limpieza por chorro Sa 1, Sa 2, Sa 2½, Sa 3 y manual/mecánica St 2, St 3.",
+"key": ""
+},
+{
+"code": "ISO 9223",
+"title": "Corrosividad atmosférica",
+"area": "Corrosión y recubrimientos",
+"summary": "Clasificación de la corrosividad de la atmósfera por pérdida de masa del acero, zinc, cobre y aluminio.",
+"key": ""
+},
+{
+"code": "ISO 1461",
+"title": "Galvanizado en caliente",
+"area": "Corrosión y recubrimientos",
+"summary": "Requisitos y espesores mínimos de recubrimientos de zinc por inmersión en caliente.",
+"key": ""
+},
+{
+"code": "ISO 19840",
+"title": "Espesor de película seca",
+"area": "Corrosión y recubrimientos",
+"summary": "Medición y criterios de aceptación de espesor sobre superficies rugosas.",
+"key": ""
+},
+{
+"code": "ISO 4624",
+"title": "Adherencia por tracción (pull-off)",
+"area": "Corrosión y recubrimientos",
+"summary": "Ensayo de adherencia de recubrimientos por arrancamiento.",
+"key": ""
+},
+{
+"code": "ISO 2409",
+"title": "Adherencia por corte cuadriculado",
+"area": "Corrosión y recubrimientos",
+"summary": "Ensayo rápido de adherencia clasificado de 0 a 5.",
+"key": ""
+}
+],
+"standard_areas": [
+"Rodamientos",
+"Engranes y transmisiones",
+"Tolerancias y dibujo técnico",
+"Elementos de unión y sellos",
+"Lubricación y análisis de aceite",
+"Vibraciones y monitoreo de condición",
+"Gestión del mantenimiento y activos",
+"Seguridad de máquinas",
+"Hidráulica y neumática",
+"Bombas, compresores y ventiladores",
+"Motores eléctricos (IEC)",
+"Soldadura y ensayos no destructivos",
+"Materiales y ensayos mecánicos",
+"Corrosión y recubrimientos"
+],
+"bearings": [
+{
+"designation": "61900",
+"series": "619",
+"family": "deepGroove",
+"d": 10.0,
+"D": 22.0,
+"B": 6.0
+},
+{
+"designation": "61901",
+"series": "619",
+"family": "deepGroove",
+"d": 12.0,
+"D": 24.0,
+"B": 6.0
+},
+{
+"designation": "61902",
+"series": "619",
+"family": "deepGroove",
+"d": 15.0,
+"D": 28.0,
+"B": 7.0
+},
+{
+"designation": "61903",
+"series": "619",
+"family": "deepGroove",
+"d": 17.0,
+"D": 30.0,
+"B": 7.0
+},
+{
+"designation": "61904",
+"series": "619",
+"family": "deepGroove",
+"d": 20.0,
+"D": 37.0,
+"B": 9.0
+},
+{
+"designation": "61905",
+"series": "619",
+"family": "deepGroove",
+"d": 25.0,
+"D": 42.0,
+"B": 9.0
+},
+{
+"designation": "61906",
+"series": "619",
+"family": "deepGroove",
+"d": 30.0,
+"D": 47.0,
+"B": 9.0
+},
+{
+"designation": "61907",
+"series": "619",
+"family": "deepGroove",
+"d": 35.0,
+"D": 55.0,
+"B": 10.0
+},
+{
+"designation": "61908",
+"series": "619",
+"family": "deepGroove",
+"d": 40.0,
+"D": 62.0,
+"B": 12.0
+},
+{
+"designation": "61909",
+"series": "619",
+"family": "deepGroove",
+"d": 45.0,
+"D": 68.0,
+"B": 12.0
+},
+{
+"designation": "61910",
+"series": "619",
+"family": "deepGroove",
+"d": 50.0,
+"D": 72.0,
+"B": 12.0
+},
+{
+"designation": "61911",
+"series": "619",
+"family": "deepGroove",
+"d": 55.0,
+"D": 80.0,
+"B": 13.0
+},
+{
+"designation": "61912",
+"series": "619",
+"family": "deepGroove",
+"d": 60.0,
+"D": 85.0,
+"B": 13.0
+},
+{
+"designation": "61913",
+"series": "619",
+"family": "deepGroove",
+"d": 65.0,
+"D": 90.0,
+"B": 13.0
+},
+{
+"designation": "61914",
+"series": "619",
+"family": "deepGroove",
+"d": 70.0,
+"D": 100.0,
+"B": 16.0
+},
+{
+"designation": "61915",
+"series": "619",
+"family": "deepGroove",
+"d": 75.0,
+"D": 105.0,
+"B": 16.0
+},
+{
+"designation": "61916",
+"series": "619",
+"family": "deepGroove",
+"d": 80.0,
+"D": 110.0,
+"B": 16.0
+},
+{
+"designation": "6000",
+"series": "60",
+"family": "deepGroove",
+"d": 10.0,
+"D": 26.0,
+"B": 8.0
+},
+{
+"designation": "6001",
+"series": "60",
+"family": "deepGroove",
+"d": 12.0,
+"D": 28.0,
+"B": 8.0
+},
+{
+"designation": "6002",
+"series": "60",
+"family": "deepGroove",
+"d": 15.0,
+"D": 32.0,
+"B": 9.0
+},
+{
+"designation": "6003",
+"series": "60",
+"family": "deepGroove",
+"d": 17.0,
+"D": 35.0,
+"B": 10.0
+},
+{
+"designation": "6004",
+"series": "60",
+"family": "deepGroove",
+"d": 20.0,
+"D": 42.0,
+"B": 12.0
+},
+{
+"designation": "6005",
+"series": "60",
+"family": "deepGroove",
+"d": 25.0,
+"D": 47.0,
+"B": 12.0
+},
+{
+"designation": "6006",
+"series": "60",
+"family": "deepGroove",
+"d": 30.0,
+"D": 55.0,
+"B": 13.0
+},
+{
+"designation": "6007",
+"series": "60",
+"family": "deepGroove",
+"d": 35.0,
+"D": 62.0,
+"B": 14.0
+},
+{
+"designation": "6008",
+"series": "60",
+"family": "deepGroove",
+"d": 40.0,
+"D": 68.0,
+"B": 15.0
+},
+{
+"designation": "6009",
+"series": "60",
+"family": "deepGroove",
+"d": 45.0,
+"D": 75.0,
+"B": 16.0
+},
+{
+"designation": "6010",
+"series": "60",
+"family": "deepGroove",
+"d": 50.0,
+"D": 80.0,
+"B": 16.0
+},
+{
+"designation": "6011",
+"series": "60",
+"family": "deepGroove",
+"d": 55.0,
+"D": 90.0,
+"B": 18.0
+},
+{
+"designation": "6012",
+"series": "60",
+"family": "deepGroove",
+"d": 60.0,
+"D": 95.0,
+"B": 18.0
+},
+{
+"designation": "6013",
+"series": "60",
+"family": "deepGroove",
+"d": 65.0,
+"D": 100.0,
+"B": 18.0
+},
+{
+"designation": "6014",
+"series": "60",
+"family": "deepGroove",
+"d": 70.0,
+"D": 110.0,
+"B": 20.0
+},
+{
+"designation": "6015",
+"series": "60",
+"family": "deepGroove",
+"d": 75.0,
+"D": 115.0,
+"B": 20.0
+},
+{
+"designation": "6016",
+"series": "60",
+"family": "deepGroove",
+"d": 80.0,
+"D": 125.0,
+"B": 22.0
+},
+{
+"designation": "6017",
+"series": "60",
+"family": "deepGroove",
+"d": 85.0,
+"D": 130.0,
+"B": 22.0
+},
+{
+"designation": "6018",
+"series": "60",
+"family": "deepGroove",
+"d": 90.0,
+"D": 140.0,
+"B": 24.0
+},
+{
+"designation": "6019",
+"series": "60",
+"family": "deepGroove",
+"d": 95.0,
+"D": 145.0,
+"B": 24.0
+},
+{
+"designation": "6020",
+"series": "60",
+"family": "deepGroove",
+"d": 100.0,
+"D": 150.0,
+"B": 24.0
+},
+{
+"designation": "6021",
+"series": "60",
+"family": "deepGroove",
+"d": 105.0,
+"D": 160.0,
+"B": 26.0
+},
+{
+"designation": "6022",
+"series": "60",
+"family": "deepGroove",
+"d": 110.0,
+"D": 170.0,
+"B": 28.0
+},
+{
+"designation": "6024",
+"series": "60",
+"family": "deepGroove",
+"d": 120.0,
+"D": 180.0,
+"B": 28.0
+},
+{
+"designation": "6200",
+"series": "62",
+"family": "deepGroove",
+"d": 10.0,
+"D": 30.0,
+"B": 9.0
+},
+{
+"designation": "6201",
+"series": "62",
+"family": "deepGroove",
+"d": 12.0,
+"D": 32.0,
+"B": 10.0
+},
+{
+"designation": "6202",
+"series": "62",
+"family": "deepGroove",
+"d": 15.0,
+"D": 35.0,
+"B": 11.0
+},
+{
+"designation": "6203",
+"series": "62",
+"family": "deepGroove",
+"d": 17.0,
+"D": 40.0,
+"B": 12.0
+},
+{
+"designation": "6204",
+"series": "62",
+"family": "deepGroove",
+"d": 20.0,
+"D": 47.0,
+"B": 14.0
+},
+{
+"designation": "6205",
+"series": "62",
+"family": "deepGroove",
+"d": 25.0,
+"D": 52.0,
+"B": 15.0
+},
+{
+"designation": "6206",
+"series": "62",
+"family": "deepGroove",
+"d": 30.0,
+"D": 62.0,
+"B": 16.0
+},
+{
+"designation": "6207",
+"series": "62",
+"family": "deepGroove",
+"d": 35.0,
+"D": 72.0,
+"B": 17.0
+},
+{
+"designation": "6208",
+"series": "62",
+"family": "deepGroove",
+"d": 40.0,
+"D": 80.0,
+"B": 18.0
+},
+{
+"designation": "6209",
+"series": "62",
+"family": "deepGroove",
+"d": 45.0,
+"D": 85.0,
+"B": 19.0
+},
+{
+"designation": "6210",
+"series": "62",
+"family": "deepGroove",
+"d": 50.0,
+"D": 90.0,
+"B": 20.0
+},
+{
+"designation": "6211",
+"series": "62",
+"family": "deepGroove",
+"d": 55.0,
+"D": 100.0,
+"B": 21.0
+},
+{
+"designation": "6212",
+"series": "62",
+"family": "deepGroove",
+"d": 60.0,
+"D": 110.0,
+"B": 22.0
+},
+{
+"designation": "6213",
+"series": "62",
+"family": "deepGroove",
+"d": 65.0,
+"D": 120.0,
+"B": 23.0
+},
+{
+"designation": "6214",
+"series": "62",
+"family": "deepGroove",
+"d": 70.0,
+"D": 125.0,
+"B": 24.0
+},
+{
+"designation": "6215",
+"series": "62",
+"family": "deepGroove",
+"d": 75.0,
+"D": 130.0,
+"B": 25.0
+},
+{
+"designation": "6216",
+"series": "62",
+"family": "deepGroove",
+"d": 80.0,
+"D": 140.0,
+"B": 26.0
+},
+{
+"designation": "6217",
+"series": "62",
+"family": "deepGroove",
+"d": 85.0,
+"D": 150.0,
+"B": 28.0
+},
+{
+"designation": "6218",
+"series": "62",
+"family": "deepGroove",
+"d": 90.0,
+"D": 160.0,
+"B": 30.0
+},
+{
+"designation": "6219",
+"series": "62",
+"family": "deepGroove",
+"d": 95.0,
+"D": 170.0,
+"B": 32.0
+},
+{
+"designation": "6220",
+"series": "62",
+"family": "deepGroove",
+"d": 100.0,
+"D": 180.0,
+"B": 34.0
+},
+{
+"designation": "6221",
+"series": "62",
+"family": "deepGroove",
+"d": 105.0,
+"D": 190.0,
+"B": 36.0
+},
+{
+"designation": "6222",
+"series": "62",
+"family": "deepGroove",
+"d": 110.0,
+"D": 200.0,
+"B": 38.0
+},
+{
+"designation": "6224",
+"series": "62",
+"family": "deepGroove",
+"d": 120.0,
+"D": 215.0,
+"B": 40.0
+},
+{
+"designation": "6300",
+"series": "63",
+"family": "deepGroove",
+"d": 10.0,
+"D": 35.0,
+"B": 11.0
+},
+{
+"designation": "6301",
+"series": "63",
+"family": "deepGroove",
+"d": 12.0,
+"D": 37.0,
+"B": 12.0
+},
+{
+"designation": "6302",
+"series": "63",
+"family": "deepGroove",
+"d": 15.0,
+"D": 42.0,
+"B": 13.0
+},
+{
+"designation": "6303",
+"series": "63",
+"family": "deepGroove",
+"d": 17.0,
+"D": 47.0,
+"B": 14.0
+},
+{
+"designation": "6304",
+"series": "63",
+"family": "deepGroove",
+"d": 20.0,
+"D": 52.0,
+"B": 15.0
+},
+{
+"designation": "6305",
+"series": "63",
+"family": "deepGroove",
+"d": 25.0,
+"D": 62.0,
+"B": 17.0
+},
+{
+"designation": "6306",
+"series": "63",
+"family": "deepGroove",
+"d": 30.0,
+"D": 72.0,
+"B": 19.0
+},
+{
+"designation": "6307",
+"series": "63",
+"family": "deepGroove",
+"d": 35.0,
+"D": 80.0,
+"B": 21.0
+},
+{
+"designation": "6308",
+"series": "63",
+"family": "deepGroove",
+"d": 40.0,
+"D": 90.0,
+"B": 23.0
+},
+{
+"designation": "6309",
+"series": "63",
+"family": "deepGroove",
+"d": 45.0,
+"D": 100.0,
+"B": 25.0
+},
+{
+"designation": "6310",
+"series": "63",
+"family": "deepGroove",
+"d": 50.0,
+"D": 110.0,
+"B": 27.0
+},
+{
+"designation": "6311",
+"series": "63",
+"family": "deepGroove",
+"d": 55.0,
+"D": 120.0,
+"B": 29.0
+},
+{
+"designation": "6312",
+"series": "63",
+"family": "deepGroove",
+"d": 60.0,
+"D": 130.0,
+"B": 31.0
+},
+{
+"designation": "6313",
+"series": "63",
+"family": "deepGroove",
+"d": 65.0,
+"D": 140.0,
+"B": 33.0
+},
+{
+"designation": "6314",
+"series": "63",
+"family": "deepGroove",
+"d": 70.0,
+"D": 150.0,
+"B": 35.0
+},
+{
+"designation": "6315",
+"series": "63",
+"family": "deepGroove",
+"d": 75.0,
+"D": 160.0,
+"B": 37.0
+},
+{
+"designation": "6316",
+"series": "63",
+"family": "deepGroove",
+"d": 80.0,
+"D": 170.0,
+"B": 39.0
+},
+{
+"designation": "6317",
+"series": "63",
+"family": "deepGroove",
+"d": 85.0,
+"D": 180.0,
+"B": 41.0
+},
+{
+"designation": "6318",
+"series": "63",
+"family": "deepGroove",
+"d": 90.0,
+"D": 190.0,
+"B": 43.0
+},
+{
+"designation": "6319",
+"series": "63",
+"family": "deepGroove",
+"d": 95.0,
+"D": 200.0,
+"B": 45.0
+},
+{
+"designation": "6320",
+"series": "63",
+"family": "deepGroove",
+"d": 100.0,
+"D": 215.0,
+"B": 47.0
+},
+{
+"designation": "6321",
+"series": "63",
+"family": "deepGroove",
+"d": 105.0,
+"D": 225.0,
+"B": 49.0
+},
+{
+"designation": "6322",
+"series": "63",
+"family": "deepGroove",
+"d": 110.0,
+"D": 240.0,
+"B": 50.0
+},
+{
+"designation": "6324",
+"series": "63",
+"family": "deepGroove",
+"d": 120.0,
+"D": 260.0,
+"B": 55.0
+},
+{
+"designation": "6403",
+"series": "64",
+"family": "deepGroove",
+"d": 17.0,
+"D": 62.0,
+"B": 17.0
+},
+{
+"designation": "6404",
+"series": "64",
+"family": "deepGroove",
+"d": 20.0,
+"D": 72.0,
+"B": 19.0
+},
+{
+"designation": "6405",
+"series": "64",
+"family": "deepGroove",
+"d": 25.0,
+"D": 80.0,
+"B": 21.0
+},
+{
+"designation": "6406",
+"series": "64",
+"family": "deepGroove",
+"d": 30.0,
+"D": 90.0,
+"B": 23.0
+},
+{
+"designation": "6407",
+"series": "64",
+"family": "deepGroove",
+"d": 35.0,
+"D": 100.0,
+"B": 25.0
+},
+{
+"designation": "6408",
+"series": "64",
+"family": "deepGroove",
+"d": 40.0,
+"D": 110.0,
+"B": 27.0
+},
+{
+"designation": "6409",
+"series": "64",
+"family": "deepGroove",
+"d": 45.0,
+"D": 120.0,
+"B": 29.0
+},
+{
+"designation": "6410",
+"series": "64",
+"family": "deepGroove",
+"d": 50.0,
+"D": 130.0,
+"B": 31.0
+},
+{
+"designation": "6411",
+"series": "64",
+"family": "deepGroove",
+"d": 55.0,
+"D": 140.0,
+"B": 33.0
+},
+{
+"designation": "6412",
+"series": "64",
+"family": "deepGroove",
+"d": 60.0,
+"D": 150.0,
+"B": 35.0
+},
+{
+"designation": "7200 B",
+"series": "72 B",
+"family": "angular",
+"d": 10.0,
+"D": 30.0,
+"B": 9.0
+},
+{
+"designation": "7201 B",
+"series": "72 B",
+"family": "angular",
+"d": 12.0,
+"D": 32.0,
+"B": 10.0
+},
+{
+"designation": "7202 B",
+"series": "72 B",
+"family": "angular",
+"d": 15.0,
+"D": 35.0,
+"B": 11.0
+},
+{
+"designation": "7203 B",
+"series": "72 B",
+"family": "angular",
+"d": 17.0,
+"D": 40.0,
+"B": 12.0
+},
+{
+"designation": "7204 B",
+"series": "72 B",
+"family": "angular",
+"d": 20.0,
+"D": 47.0,
+"B": 14.0
+},
+{
+"designation": "7205 B",
+"series": "72 B",
+"family": "angular",
+"d": 25.0,
+"D": 52.0,
+"B": 15.0
+},
+{
+"designation": "7206 B",
+"series": "72 B",
+"family": "angular",
+"d": 30.0,
+"D": 62.0,
+"B": 16.0
+},
+{
+"designation": "7207 B",
+"series": "72 B",
+"family": "angular",
+"d": 35.0,
+"D": 72.0,
+"B": 17.0
+},
+{
+"designation": "7208 B",
+"series": "72 B",
+"family": "angular",
+"d": 40.0,
+"D": 80.0,
+"B": 18.0
+},
+{
+"designation": "7209 B",
+"series": "72 B",
+"family": "angular",
+"d": 45.0,
+"D": 85.0,
+"B": 19.0
+},
+{
+"designation": "7210 B",
+"series": "72 B",
+"family": "angular",
+"d": 50.0,
+"D": 90.0,
+"B": 20.0
+},
+{
+"designation": "7211 B",
+"series": "72 B",
+"family": "angular",
+"d": 55.0,
+"D": 100.0,
+"B": 21.0
+},
+{
+"designation": "7212 B",
+"series": "72 B",
+"family": "angular",
+"d": 60.0,
+"D": 110.0,
+"B": 22.0
+},
+{
+"designation": "7213 B",
+"series": "72 B",
+"family": "angular",
+"d": 65.0,
+"D": 120.0,
+"B": 23.0
+},
+{
+"designation": "7214 B",
+"series": "72 B",
+"family": "angular",
+"d": 70.0,
+"D": 125.0,
+"B": 24.0
+},
+{
+"designation": "7215 B",
+"series": "72 B",
+"family": "angular",
+"d": 75.0,
+"D": 130.0,
+"B": 25.0
+},
+{
+"designation": "7216 B",
+"series": "72 B",
+"family": "angular",
+"d": 80.0,
+"D": 140.0,
+"B": 26.0
+},
+{
+"designation": "7217 B",
+"series": "72 B",
+"family": "angular",
+"d": 85.0,
+"D": 150.0,
+"B": 28.0
+},
+{
+"designation": "7218 B",
+"series": "72 B",
+"family": "angular",
+"d": 90.0,
+"D": 160.0,
+"B": 30.0
+},
+{
+"designation": "7219 B",
+"series": "72 B",
+"family": "angular",
+"d": 95.0,
+"D": 170.0,
+"B": 32.0
+},
+{
+"designation": "7220 B",
+"series": "72 B",
+"family": "angular",
+"d": 100.0,
+"D": 180.0,
+"B": 34.0
+},
+{
+"designation": "7221 B",
+"series": "72 B",
+"family": "angular",
+"d": 105.0,
+"D": 190.0,
+"B": 36.0
+},
+{
+"designation": "7222 B",
+"series": "72 B",
+"family": "angular",
+"d": 110.0,
+"D": 200.0,
+"B": 38.0
+},
+{
+"designation": "7224 B",
+"series": "72 B",
+"family": "angular",
+"d": 120.0,
+"D": 215.0,
+"B": 40.0
+},
+{
+"designation": "7300 B",
+"series": "73 B",
+"family": "angular",
+"d": 10.0,
+"D": 35.0,
+"B": 11.0
+},
+{
+"designation": "7301 B",
+"series": "73 B",
+"family": "angular",
+"d": 12.0,
+"D": 37.0,
+"B": 12.0
+},
+{
+"designation": "7302 B",
+"series": "73 B",
+"family": "angular",
+"d": 15.0,
+"D": 42.0,
+"B": 13.0
+},
+{
+"designation": "7303 B",
+"series": "73 B",
+"family": "angular",
+"d": 17.0,
+"D": 47.0,
+"B": 14.0
+},
+{
+"designation": "7304 B",
+"series": "73 B",
+"family": "angular",
+"d": 20.0,
+"D": 52.0,
+"B": 15.0
+},
+{
+"designation": "7305 B",
+"series": "73 B",
+"family": "angular",
+"d": 25.0,
+"D": 62.0,
+"B": 17.0
+},
+{
+"designation": "7306 B",
+"series": "73 B",
+"family": "angular",
+"d": 30.0,
+"D": 72.0,
+"B": 19.0
+},
+{
+"designation": "7307 B",
+"series": "73 B",
+"family": "angular",
+"d": 35.0,
+"D": 80.0,
+"B": 21.0
+},
+{
+"designation": "7308 B",
+"series": "73 B",
+"family": "angular",
+"d": 40.0,
+"D": 90.0,
+"B": 23.0
+},
+{
+"designation": "7309 B",
+"series": "73 B",
+"family": "angular",
+"d": 45.0,
+"D": 100.0,
+"B": 25.0
+},
+{
+"designation": "7310 B",
+"series": "73 B",
+"family": "angular",
+"d": 50.0,
+"D": 110.0,
+"B": 27.0
+},
+{
+"designation": "7311 B",
+"series": "73 B",
+"family": "angular",
+"d": 55.0,
+"D": 120.0,
+"B": 29.0
+},
+{
+"designation": "7312 B",
+"series": "73 B",
+"family": "angular",
+"d": 60.0,
+"D": 130.0,
+"B": 31.0
+},
+{
+"designation": "7313 B",
+"series": "73 B",
+"family": "angular",
+"d": 65.0,
+"D": 140.0,
+"B": 33.0
+},
+{
+"designation": "7314 B",
+"series": "73 B",
+"family": "angular",
+"d": 70.0,
+"D": 150.0,
+"B": 35.0
+},
+{
+"designation": "7315 B",
+"series": "73 B",
+"family": "angular",
+"d": 75.0,
+"D": 160.0,
+"B": 37.0
+},
+{
+"designation": "7316 B",
+"series": "73 B",
+"family": "angular",
+"d": 80.0,
+"D": 170.0,
+"B": 39.0
+},
+{
+"designation": "7317 B",
+"series": "73 B",
+"family": "angular",
+"d": 85.0,
+"D": 180.0,
+"B": 41.0
+},
+{
+"designation": "7318 B",
+"series": "73 B",
+"family": "angular",
+"d": 90.0,
+"D": 190.0,
+"B": 43.0
+},
+{
+"designation": "7319 B",
+"series": "73 B",
+"family": "angular",
+"d": 95.0,
+"D": 200.0,
+"B": 45.0
+},
+{
+"designation": "7320 B",
+"series": "73 B",
+"family": "angular",
+"d": 100.0,
+"D": 215.0,
+"B": 47.0
+},
+{
+"designation": "7321 B",
+"series": "73 B",
+"family": "angular",
+"d": 105.0,
+"D": 225.0,
+"B": 49.0
+},
+{
+"designation": "7322 B",
+"series": "73 B",
+"family": "angular",
+"d": 110.0,
+"D": 240.0,
+"B": 50.0
+},
+{
+"designation": "7324 B",
+"series": "73 B",
+"family": "angular",
+"d": 120.0,
+"D": 260.0,
+"B": 55.0
+},
+{
+"designation": "3200 A",
+"series": "32 A (doble hilera)",
+"family": "angular",
+"d": 10.0,
+"D": 30.0,
+"B": 14.0
+},
+{
+"designation": "3201 A",
+"series": "32 A (doble hilera)",
+"family": "angular",
+"d": 12.0,
+"D": 32.0,
+"B": 15.9
+},
+{
+"designation": "3202 A",
+"series": "32 A (doble hilera)",
+"family": "angular",
+"d": 15.0,
+"D": 35.0,
+"B": 15.9
+},
+{
+"designation": "3203 A",
+"series": "32 A (doble hilera)",
+"family": "angular",
+"d": 17.0,
+"D": 40.0,
+"B": 17.5
+},
+{
+"designation": "3204 A",
+"series": "32 A (doble hilera)",
+"family": "angular",
+"d": 20.0,
+"D": 47.0,
+"B": 20.6
+},
+{
+"designation": "3205 A",
+"series": "32 A (doble hilera)",
+"family": "angular",
+"d": 25.0,
+"D": 52.0,
+"B": 20.6
+},
+{
+"designation": "3206 A",
+"series": "32 A (doble hilera)",
+"family": "angular",
+"d": 30.0,
+"D": 62.0,
+"B": 23.8
+},
+{
+"designation": "3207 A",
+"series": "32 A (doble hilera)",
+"family": "angular",
+"d": 35.0,
+"D": 72.0,
+"B": 27.0
+},
+{
+"designation": "3208 A",
+"series": "32 A (doble hilera)",
+"family": "angular",
+"d": 40.0,
+"D": 80.0,
+"B": 30.2
+},
+{
+"designation": "3209 A",
+"series": "32 A (doble hilera)",
+"family": "angular",
+"d": 45.0,
+"D": 85.0,
+"B": 30.2
+},
+{
+"designation": "3210 A",
+"series": "32 A (doble hilera)",
+"family": "angular",
+"d": 50.0,
+"D": 90.0,
+"B": 30.2
+},
+{
+"designation": "3211 A",
+"series": "32 A (doble hilera)",
+"family": "angular",
+"d": 55.0,
+"D": 100.0,
+"B": 33.3
+},
+{
+"designation": "3212 A",
+"series": "32 A (doble hilera)",
+"family": "angular",
+"d": 60.0,
+"D": 110.0,
+"B": 36.5
+},
+{
+"designation": "3213 A",
+"series": "32 A (doble hilera)",
+"family": "angular",
+"d": 65.0,
+"D": 120.0,
+"B": 38.1
+},
+{
+"designation": "3214 A",
+"series": "32 A (doble hilera)",
+"family": "angular",
+"d": 70.0,
+"D": 125.0,
+"B": 39.7
+},
+{
+"designation": "1200",
+"series": "12",
+"family": "selfAligning",
+"d": 10.0,
+"D": 30.0,
+"B": 9.0
+},
+{
+"designation": "1201",
+"series": "12",
+"family": "selfAligning",
+"d": 12.0,
+"D": 32.0,
+"B": 10.0
+},
+{
+"designation": "1202",
+"series": "12",
+"family": "selfAligning",
+"d": 15.0,
+"D": 35.0,
+"B": 11.0
+},
+{
+"designation": "1203",
+"series": "12",
+"family": "selfAligning",
+"d": 17.0,
+"D": 40.0,
+"B": 12.0
+},
+{
+"designation": "1204",
+"series": "12",
+"family": "selfAligning",
+"d": 20.0,
+"D": 47.0,
+"B": 14.0
+},
+{
+"designation": "1205",
+"series": "12",
+"family": "selfAligning",
+"d": 25.0,
+"D": 52.0,
+"B": 15.0
+},
+{
+"designation": "1206",
+"series": "12",
+"family": "selfAligning",
+"d": 30.0,
+"D": 62.0,
+"B": 16.0
+},
+{
+"designation": "1207",
+"series": "12",
+"family": "selfAligning",
+"d": 35.0,
+"D": 72.0,
+"B": 17.0
+},
+{
+"designation": "1208",
+"series": "12",
+"family": "selfAligning",
+"d": 40.0,
+"D": 80.0,
+"B": 18.0
+},
+{
+"designation": "1209",
+"series": "12",
+"family": "selfAligning",
+"d": 45.0,
+"D": 85.0,
+"B": 19.0
+},
+{
+"designation": "1210",
+"series": "12",
+"family": "selfAligning",
+"d": 50.0,
+"D": 90.0,
+"B": 20.0
+},
+{
+"designation": "1211",
+"series": "12",
+"family": "selfAligning",
+"d": 55.0,
+"D": 100.0,
+"B": 21.0
+},
+{
+"designation": "1212",
+"series": "12",
+"family": "selfAligning",
+"d": 60.0,
+"D": 110.0,
+"B": 22.0
+},
+{
+"designation": "1213",
+"series": "12",
+"family": "selfAligning",
+"d": 65.0,
+"D": 120.0,
+"B": 23.0
+},
+{
+"designation": "1214",
+"series": "12",
+"family": "selfAligning",
+"d": 70.0,
+"D": 125.0,
+"B": 24.0
+},
+{
+"designation": "1215",
+"series": "12",
+"family": "selfAligning",
+"d": 75.0,
+"D": 130.0,
+"B": 25.0
+},
+{
+"designation": "1216",
+"series": "12",
+"family": "selfAligning",
+"d": 80.0,
+"D": 140.0,
+"B": 26.0
+},
+{
+"designation": "1217",
+"series": "12",
+"family": "selfAligning",
+"d": 85.0,
+"D": 150.0,
+"B": 28.0
+},
+{
+"designation": "1218",
+"series": "12",
+"family": "selfAligning",
+"d": 90.0,
+"D": 160.0,
+"B": 30.0
+},
+{
+"designation": "1219",
+"series": "12",
+"family": "selfAligning",
+"d": 95.0,
+"D": 170.0,
+"B": 32.0
+},
+{
+"designation": "1220",
+"series": "12",
+"family": "selfAligning",
+"d": 100.0,
+"D": 180.0,
+"B": 34.0
+},
+{
+"designation": "1221",
+"series": "12",
+"family": "selfAligning",
+"d": 105.0,
+"D": 190.0,
+"B": 36.0
+},
+{
+"designation": "1222",
+"series": "12",
+"family": "selfAligning",
+"d": 110.0,
+"D": 200.0,
+"B": 38.0
+},
+{
+"designation": "1300",
+"series": "13",
+"family": "selfAligning",
+"d": 10.0,
+"D": 35.0,
+"B": 11.0
+},
+{
+"designation": "1301",
+"series": "13",
+"family": "selfAligning",
+"d": 12.0,
+"D": 37.0,
+"B": 12.0
+},
+{
+"designation": "1302",
+"series": "13",
+"family": "selfAligning",
+"d": 15.0,
+"D": 42.0,
+"B": 13.0
+},
+{
+"designation": "1303",
+"series": "13",
+"family": "selfAligning",
+"d": 17.0,
+"D": 47.0,
+"B": 14.0
+},
+{
+"designation": "1304",
+"series": "13",
+"family": "selfAligning",
+"d": 20.0,
+"D": 52.0,
+"B": 15.0
+},
+{
+"designation": "1305",
+"series": "13",
+"family": "selfAligning",
+"d": 25.0,
+"D": 62.0,
+"B": 17.0
+},
+{
+"designation": "1306",
+"series": "13",
+"family": "selfAligning",
+"d": 30.0,
+"D": 72.0,
+"B": 19.0
+},
+{
+"designation": "1307",
+"series": "13",
+"family": "selfAligning",
+"d": 35.0,
+"D": 80.0,
+"B": 21.0
+},
+{
+"designation": "1308",
+"series": "13",
+"family": "selfAligning",
+"d": 40.0,
+"D": 90.0,
+"B": 23.0
+},
+{
+"designation": "1309",
+"series": "13",
+"family": "selfAligning",
+"d": 45.0,
+"D": 100.0,
+"B": 25.0
+},
+{
+"designation": "1310",
+"series": "13",
+"family": "selfAligning",
+"d": 50.0,
+"D": 110.0,
+"B": 27.0
+},
+{
+"designation": "1311",
+"series": "13",
+"family": "selfAligning",
+"d": 55.0,
+"D": 120.0,
+"B": 29.0
+},
+{
+"designation": "1312",
+"series": "13",
+"family": "selfAligning",
+"d": 60.0,
+"D": 130.0,
+"B": 31.0
+},
+{
+"designation": "1313",
+"series": "13",
+"family": "selfAligning",
+"d": 65.0,
+"D": 140.0,
+"B": 33.0
+},
+{
+"designation": "1314",
+"series": "13",
+"family": "selfAligning",
+"d": 70.0,
+"D": 150.0,
+"B": 35.0
+},
+{
+"designation": "1315",
+"series": "13",
+"family": "selfAligning",
+"d": 75.0,
+"D": 160.0,
+"B": 37.0
+},
+{
+"designation": "1316",
+"series": "13",
+"family": "selfAligning",
+"d": 80.0,
+"D": 170.0,
+"B": 39.0
+},
+{
+"designation": "1317",
+"series": "13",
+"family": "selfAligning",
+"d": 85.0,
+"D": 180.0,
+"B": 41.0
+},
+{
+"designation": "1318",
+"series": "13",
+"family": "selfAligning",
+"d": 90.0,
+"D": 190.0,
+"B": 43.0
+},
+{
+"designation": "1319",
+"series": "13",
+"family": "selfAligning",
+"d": 95.0,
+"D": 200.0,
+"B": 45.0
+},
+{
+"designation": "1320",
+"series": "13",
+"family": "selfAligning",
+"d": 100.0,
+"D": 215.0,
+"B": 47.0
+},
+{
+"designation": "1321",
+"series": "13",
+"family": "selfAligning",
+"d": 105.0,
+"D": 225.0,
+"B": 49.0
+},
+{
+"designation": "1322",
+"series": "13",
+"family": "selfAligning",
+"d": 110.0,
+"D": 240.0,
+"B": 50.0
+},
+{
+"designation": "2204",
+"series": "22",
+"family": "selfAligning",
+"d": 20.0,
+"D": 47.0,
+"B": 18.0
+},
+{
+"designation": "2205",
+"series": "22",
+"family": "selfAligning",
+"d": 25.0,
+"D": 52.0,
+"B": 18.0
+},
+{
+"designation": "2206",
+"series": "22",
+"family": "selfAligning",
+"d": 30.0,
+"D": 62.0,
+"B": 20.0
+},
+{
+"designation": "2207",
+"series": "22",
+"family": "selfAligning",
+"d": 35.0,
+"D": 72.0,
+"B": 23.0
+},
+{
+"designation": "2208",
+"series": "22",
+"family": "selfAligning",
+"d": 40.0,
+"D": 80.0,
+"B": 23.0
+},
+{
+"designation": "2209",
+"series": "22",
+"family": "selfAligning",
+"d": 45.0,
+"D": 85.0,
+"B": 23.0
+},
+{
+"designation": "2210",
+"series": "22",
+"family": "selfAligning",
+"d": 50.0,
+"D": 90.0,
+"B": 23.0
+},
+{
+"designation": "2211",
+"series": "22",
+"family": "selfAligning",
+"d": 55.0,
+"D": 100.0,
+"B": 25.0
+},
+{
+"designation": "2212",
+"series": "22",
+"family": "selfAligning",
+"d": 60.0,
+"D": 110.0,
+"B": 28.0
+},
+{
+"designation": "2213",
+"series": "22",
+"family": "selfAligning",
+"d": 65.0,
+"D": 120.0,
+"B": 31.0
+},
+{
+"designation": "2214",
+"series": "22",
+"family": "selfAligning",
+"d": 70.0,
+"D": 125.0,
+"B": 31.0
+},
+{
+"designation": "2215",
+"series": "22",
+"family": "selfAligning",
+"d": 75.0,
+"D": 130.0,
+"B": 31.0
+},
+{
+"designation": "2216",
+"series": "22",
+"family": "selfAligning",
+"d": 80.0,
+"D": 140.0,
+"B": 33.0
+},
+{
+"designation": "2217",
+"series": "22",
+"family": "selfAligning",
+"d": 85.0,
+"D": 150.0,
+"B": 36.0
+},
+{
+"designation": "2218",
+"series": "22",
+"family": "selfAligning",
+"d": 90.0,
+"D": 160.0,
+"B": 40.0
+},
+{
+"designation": "2219",
+"series": "22",
+"family": "selfAligning",
+"d": 95.0,
+"D": 170.0,
+"B": 43.0
+},
+{
+"designation": "2220",
+"series": "22",
+"family": "selfAligning",
+"d": 100.0,
+"D": 180.0,
+"B": 46.0
+},
+{
+"designation": "2222",
+"series": "22",
+"family": "selfAligning",
+"d": 110.0,
+"D": 200.0,
+"B": 53.0
+},
+{
+"designation": "2304",
+"series": "23",
+"family": "selfAligning",
+"d": 20.0,
+"D": 52.0,
+"B": 21.0
+},
+{
+"designation": "2305",
+"series": "23",
+"family": "selfAligning",
+"d": 25.0,
+"D": 62.0,
+"B": 24.0
+},
+{
+"designation": "2306",
+"series": "23",
+"family": "selfAligning",
+"d": 30.0,
+"D": 72.0,
+"B": 27.0
+},
+{
+"designation": "2307",
+"series": "23",
+"family": "selfAligning",
+"d": 35.0,
+"D": 80.0,
+"B": 31.0
+},
+{
+"designation": "2308",
+"series": "23",
+"family": "selfAligning",
+"d": 40.0,
+"D": 90.0,
+"B": 33.0
+},
+{
+"designation": "2309",
+"series": "23",
+"family": "selfAligning",
+"d": 45.0,
+"D": 100.0,
+"B": 36.0
+},
+{
+"designation": "2310",
+"series": "23",
+"family": "selfAligning",
+"d": 50.0,
+"D": 110.0,
+"B": 40.0
+},
+{
+"designation": "2311",
+"series": "23",
+"family": "selfAligning",
+"d": 55.0,
+"D": 120.0,
+"B": 43.0
+},
+{
+"designation": "2312",
+"series": "23",
+"family": "selfAligning",
+"d": 60.0,
+"D": 130.0,
+"B": 46.0
+},
+{
+"designation": "2313",
+"series": "23",
+"family": "selfAligning",
+"d": 65.0,
+"D": 140.0,
+"B": 48.0
+},
+{
+"designation": "2314",
+"series": "23",
+"family": "selfAligning",
+"d": 70.0,
+"D": 150.0,
+"B": 51.0
+},
+{
+"designation": "2315",
+"series": "23",
+"family": "selfAligning",
+"d": 75.0,
+"D": 160.0,
+"B": 55.0
+},
+{
+"designation": "2316",
+"series": "23",
+"family": "selfAligning",
+"d": 80.0,
+"D": 170.0,
+"B": 58.0
+},
+{
+"designation": "2317",
+"series": "23",
+"family": "selfAligning",
+"d": 85.0,
+"D": 180.0,
+"B": 60.0
+},
+{
+"designation": "2318",
+"series": "23",
+"family": "selfAligning",
+"d": 90.0,
+"D": 190.0,
+"B": 64.0
+},
+{
+"designation": "2319",
+"series": "23",
+"family": "selfAligning",
+"d": 95.0,
+"D": 200.0,
+"B": 67.0
+},
+{
+"designation": "2320",
+"series": "23",
+"family": "selfAligning",
+"d": 100.0,
+"D": 215.0,
+"B": 73.0
+},
+{
+"designation": "2322",
+"series": "23",
+"family": "selfAligning",
+"d": 110.0,
+"D": 240.0,
+"B": 80.0
+},
+{
+"designation": "NU 1004",
+"series": "NU 10",
+"family": "cylindrical",
+"d": 20.0,
+"D": 42.0,
+"B": 12.0
+},
+{
+"designation": "NU 1005",
+"series": "NU 10",
+"family": "cylindrical",
+"d": 25.0,
+"D": 47.0,
+"B": 12.0
+},
+{
+"designation": "NU 1006",
+"series": "NU 10",
+"family": "cylindrical",
+"d": 30.0,
+"D": 55.0,
+"B": 13.0
+},
+{
+"designation": "NU 1007",
+"series": "NU 10",
+"family": "cylindrical",
+"d": 35.0,
+"D": 62.0,
+"B": 14.0
+},
+{
+"designation": "NU 1008",
+"series": "NU 10",
+"family": "cylindrical",
+"d": 40.0,
+"D": 68.0,
+"B": 15.0
+},
+{
+"designation": "NU 1009",
+"series": "NU 10",
+"family": "cylindrical",
+"d": 45.0,
+"D": 75.0,
+"B": 16.0
+},
+{
+"designation": "NU 1010",
+"series": "NU 10",
+"family": "cylindrical",
+"d": 50.0,
+"D": 80.0,
+"B": 16.0
+},
+{
+"designation": "NU 1011",
+"series": "NU 10",
+"family": "cylindrical",
+"d": 55.0,
+"D": 90.0,
+"B": 18.0
+},
+{
+"designation": "NU 1012",
+"series": "NU 10",
+"family": "cylindrical",
+"d": 60.0,
+"D": 95.0,
+"B": 18.0
+},
+{
+"designation": "NU 1013",
+"series": "NU 10",
+"family": "cylindrical",
+"d": 65.0,
+"D": 100.0,
+"B": 18.0
+},
+{
+"designation": "NU 1014",
+"series": "NU 10",
+"family": "cylindrical",
+"d": 70.0,
+"D": 110.0,
+"B": 20.0
+},
+{
+"designation": "NU 1015",
+"series": "NU 10",
+"family": "cylindrical",
+"d": 75.0,
+"D": 115.0,
+"B": 20.0
+},
+{
+"designation": "NU 1016",
+"series": "NU 10",
+"family": "cylindrical",
+"d": 80.0,
+"D": 125.0,
+"B": 22.0
+},
+{
+"designation": "NU 1017",
+"series": "NU 10",
+"family": "cylindrical",
+"d": 85.0,
+"D": 130.0,
+"B": 22.0
+},
+{
+"designation": "NU 1018",
+"series": "NU 10",
+"family": "cylindrical",
+"d": 90.0,
+"D": 140.0,
+"B": 24.0
+},
+{
+"designation": "NU 1019",
+"series": "NU 10",
+"family": "cylindrical",
+"d": 95.0,
+"D": 145.0,
+"B": 24.0
+},
+{
+"designation": "NU 1020",
+"series": "NU 10",
+"family": "cylindrical",
+"d": 100.0,
+"D": 150.0,
+"B": 24.0
+},
+{
+"designation": "NU 1021",
+"series": "NU 10",
+"family": "cylindrical",
+"d": 105.0,
+"D": 160.0,
+"B": 26.0
+},
+{
+"designation": "NU 1022",
+"series": "NU 10",
+"family": "cylindrical",
+"d": 110.0,
+"D": 170.0,
+"B": 28.0
+},
+{
+"designation": "NU 1024",
+"series": "NU 10",
+"family": "cylindrical",
+"d": 120.0,
+"D": 180.0,
+"B": 28.0
+},
+{
+"designation": "NU 202",
+"series": "NU 2",
+"family": "cylindrical",
+"d": 15.0,
+"D": 35.0,
+"B": 11.0
+},
+{
+"designation": "NU 203",
+"series": "NU 2",
+"family": "cylindrical",
+"d": 17.0,
+"D": 40.0,
+"B": 12.0
+},
+{
+"designation": "NU 204",
+"series": "NU 2",
+"family": "cylindrical",
+"d": 20.0,
+"D": 47.0,
+"B": 14.0
+},
+{
+"designation": "NU 205",
+"series": "NU 2",
+"family": "cylindrical",
+"d": 25.0,
+"D": 52.0,
+"B": 15.0
+},
+{
+"designation": "NU 206",
+"series": "NU 2",
+"family": "cylindrical",
+"d": 30.0,
+"D": 62.0,
+"B": 16.0
+},
+{
+"designation": "NU 207",
+"series": "NU 2",
+"family": "cylindrical",
+"d": 35.0,
+"D": 72.0,
+"B": 17.0
+},
+{
+"designation": "NU 208",
+"series": "NU 2",
+"family": "cylindrical",
+"d": 40.0,
+"D": 80.0,
+"B": 18.0
+},
+{
+"designation": "NU 209",
+"series": "NU 2",
+"family": "cylindrical",
+"d": 45.0,
+"D": 85.0,
+"B": 19.0
+},
+{
+"designation": "NU 210",
+"series": "NU 2",
+"family": "cylindrical",
+"d": 50.0,
+"D": 90.0,
+"B": 20.0
+},
+{
+"designation": "NU 211",
+"series": "NU 2",
+"family": "cylindrical",
+"d": 55.0,
+"D": 100.0,
+"B": 21.0
+},
+{
+"designation": "NU 212",
+"series": "NU 2",
+"family": "cylindrical",
+"d": 60.0,
+"D": 110.0,
+"B": 22.0
+},
+{
+"designation": "NU 213",
+"series": "NU 2",
+"family": "cylindrical",
+"d": 65.0,
+"D": 120.0,
+"B": 23.0
+},
+{
+"designation": "NU 214",
+"series": "NU 2",
+"family": "cylindrical",
+"d": 70.0,
+"D": 125.0,
+"B": 24.0
+},
+{
+"designation": "NU 215",
+"series": "NU 2",
+"family": "cylindrical",
+"d": 75.0,
+"D": 130.0,
+"B": 25.0
+},
+{
+"designation": "NU 216",
+"series": "NU 2",
+"family": "cylindrical",
+"d": 80.0,
+"D": 140.0,
+"B": 26.0
+},
+{
+"designation": "NU 217",
+"series": "NU 2",
+"family": "cylindrical",
+"d": 85.0,
+"D": 150.0,
+"B": 28.0
+},
+{
+"designation": "NU 218",
+"series": "NU 2",
+"family": "cylindrical",
+"d": 90.0,
+"D": 160.0,
+"B": 30.0
+},
+{
+"designation": "NU 219",
+"series": "NU 2",
+"family": "cylindrical",
+"d": 95.0,
+"D": 170.0,
+"B": 32.0
+},
+{
+"designation": "NU 220",
+"series": "NU 2",
+"family": "cylindrical",
+"d": 100.0,
+"D": 180.0,
+"B": 34.0
+},
+{
+"designation": "NU 221",
+"series": "NU 2",
+"family": "cylindrical",
+"d": 105.0,
+"D": 190.0,
+"B": 36.0
+},
+{
+"designation": "NU 222",
+"series": "NU 2",
+"family": "cylindrical",
+"d": 110.0,
+"D": 200.0,
+"B": 38.0
+},
+{
+"designation": "NU 224",
+"series": "NU 2",
+"family": "cylindrical",
+"d": 120.0,
+"D": 215.0,
+"B": 40.0
+},
+{
+"designation": "NU 302",
+"series": "NU 3",
+"family": "cylindrical",
+"d": 15.0,
+"D": 42.0,
+"B": 13.0
+},
+{
+"designation": "NU 303",
+"series": "NU 3",
+"family": "cylindrical",
+"d": 17.0,
+"D": 47.0,
+"B": 14.0
+},
+{
+"designation": "NU 304",
+"series": "NU 3",
+"family": "cylindrical",
+"d": 20.0,
+"D": 52.0,
+"B": 15.0
+},
+{
+"designation": "NU 305",
+"series": "NU 3",
+"family": "cylindrical",
+"d": 25.0,
+"D": 62.0,
+"B": 17.0
+},
+{
+"designation": "NU 306",
+"series": "NU 3",
+"family": "cylindrical",
+"d": 30.0,
+"D": 72.0,
+"B": 19.0
+},
+{
+"designation": "NU 307",
+"series": "NU 3",
+"family": "cylindrical",
+"d": 35.0,
+"D": 80.0,
+"B": 21.0
+},
+{
+"designation": "NU 308",
+"series": "NU 3",
+"family": "cylindrical",
+"d": 40.0,
+"D": 90.0,
+"B": 23.0
+},
+{
+"designation": "NU 309",
+"series": "NU 3",
+"family": "cylindrical",
+"d": 45.0,
+"D": 100.0,
+"B": 25.0
+},
+{
+"designation": "NU 310",
+"series": "NU 3",
+"family": "cylindrical",
+"d": 50.0,
+"D": 110.0,
+"B": 27.0
+},
+{
+"designation": "NU 311",
+"series": "NU 3",
+"family": "cylindrical",
+"d": 55.0,
+"D": 120.0,
+"B": 29.0
+},
+{
+"designation": "NU 312",
+"series": "NU 3",
+"family": "cylindrical",
+"d": 60.0,
+"D": 130.0,
+"B": 31.0
+},
+{
+"designation": "NU 313",
+"series": "NU 3",
+"family": "cylindrical",
+"d": 65.0,
+"D": 140.0,
+"B": 33.0
+},
+{
+"designation": "NU 314",
+"series": "NU 3",
+"family": "cylindrical",
+"d": 70.0,
+"D": 150.0,
+"B": 35.0
+},
+{
+"designation": "NU 315",
+"series": "NU 3",
+"family": "cylindrical",
+"d": 75.0,
+"D": 160.0,
+"B": 37.0
+},
+{
+"designation": "NU 316",
+"series": "NU 3",
+"family": "cylindrical",
+"d": 80.0,
+"D": 170.0,
+"B": 39.0
+},
+{
+"designation": "NU 317",
+"series": "NU 3",
+"family": "cylindrical",
+"d": 85.0,
+"D": 180.0,
+"B": 41.0
+},
+{
+"designation": "NU 318",
+"series": "NU 3",
+"family": "cylindrical",
+"d": 90.0,
+"D": 190.0,
+"B": 43.0
+},
+{
+"designation": "NU 319",
+"series": "NU 3",
+"family": "cylindrical",
+"d": 95.0,
+"D": 200.0,
+"B": 45.0
+},
+{
+"designation": "NU 320",
+"series": "NU 3",
+"family": "cylindrical",
+"d": 100.0,
+"D": 215.0,
+"B": 47.0
+},
+{
+"designation": "NU 321",
+"series": "NU 3",
+"family": "cylindrical",
+"d": 105.0,
+"D": 225.0,
+"B": 49.0
+},
+{
+"designation": "NU 322",
+"series": "NU 3",
+"family": "cylindrical",
+"d": 110.0,
+"D": 240.0,
+"B": 50.0
+},
+{
+"designation": "NU 324",
+"series": "NU 3",
+"family": "cylindrical",
+"d": 120.0,
+"D": 260.0,
+"B": 55.0
+},
+{
+"designation": "NU 2204",
+"series": "NU 22",
+"family": "cylindrical",
+"d": 20.0,
+"D": 47.0,
+"B": 18.0
+},
+{
+"designation": "NU 2205",
+"series": "NU 22",
+"family": "cylindrical",
+"d": 25.0,
+"D": 52.0,
+"B": 18.0
+},
+{
+"designation": "NU 2206",
+"series": "NU 22",
+"family": "cylindrical",
+"d": 30.0,
+"D": 62.0,
+"B": 20.0
+},
+{
+"designation": "NU 2207",
+"series": "NU 22",
+"family": "cylindrical",
+"d": 35.0,
+"D": 72.0,
+"B": 23.0
+},
+{
+"designation": "NU 2208",
+"series": "NU 22",
+"family": "cylindrical",
+"d": 40.0,
+"D": 80.0,
+"B": 23.0
+},
+{
+"designation": "NU 2209",
+"series": "NU 22",
+"family": "cylindrical",
+"d": 45.0,
+"D": 85.0,
+"B": 23.0
+},
+{
+"designation": "NU 2210",
+"series": "NU 22",
+"family": "cylindrical",
+"d": 50.0,
+"D": 90.0,
+"B": 23.0
+},
+{
+"designation": "NU 2211",
+"series": "NU 22",
+"family": "cylindrical",
+"d": 55.0,
+"D": 100.0,
+"B": 25.0
+},
+{
+"designation": "NU 2212",
+"series": "NU 22",
+"family": "cylindrical",
+"d": 60.0,
+"D": 110.0,
+"B": 28.0
+},
+{
+"designation": "NU 2213",
+"series": "NU 22",
+"family": "cylindrical",
+"d": 65.0,
+"D": 120.0,
+"B": 31.0
+},
+{
+"designation": "NU 2214",
+"series": "NU 22",
+"family": "cylindrical",
+"d": 70.0,
+"D": 125.0,
+"B": 31.0
+},
+{
+"designation": "NU 2215",
+"series": "NU 22",
+"family": "cylindrical",
+"d": 75.0,
+"D": 130.0,
+"B": 31.0
+},
+{
+"designation": "NU 2216",
+"series": "NU 22",
+"family": "cylindrical",
+"d": 80.0,
+"D": 140.0,
+"B": 33.0
+},
+{
+"designation": "NU 2217",
+"series": "NU 22",
+"family": "cylindrical",
+"d": 85.0,
+"D": 150.0,
+"B": 36.0
+},
+{
+"designation": "NU 2218",
+"series": "NU 22",
+"family": "cylindrical",
+"d": 90.0,
+"D": 160.0,
+"B": 40.0
+},
+{
+"designation": "NU 2219",
+"series": "NU 22",
+"family": "cylindrical",
+"d": 95.0,
+"D": 170.0,
+"B": 43.0
+},
+{
+"designation": "NU 2220",
+"series": "NU 22",
+"family": "cylindrical",
+"d": 100.0,
+"D": 180.0,
+"B": 46.0
+},
+{
+"designation": "NU 2222",
+"series": "NU 22",
+"family": "cylindrical",
+"d": 110.0,
+"D": 200.0,
+"B": 53.0
+},
+{
+"designation": "NU 2224",
+"series": "NU 22",
+"family": "cylindrical",
+"d": 120.0,
+"D": 215.0,
+"B": 58.0
+},
+{
+"designation": "NU 2304",
+"series": "NU 23",
+"family": "cylindrical",
+"d": 20.0,
+"D": 52.0,
+"B": 21.0
+},
+{
+"designation": "NU 2305",
+"series": "NU 23",
+"family": "cylindrical",
+"d": 25.0,
+"D": 62.0,
+"B": 24.0
+},
+{
+"designation": "NU 2306",
+"series": "NU 23",
+"family": "cylindrical",
+"d": 30.0,
+"D": 72.0,
+"B": 27.0
+},
+{
+"designation": "NU 2307",
+"series": "NU 23",
+"family": "cylindrical",
+"d": 35.0,
+"D": 80.0,
+"B": 31.0
+},
+{
+"designation": "NU 2308",
+"series": "NU 23",
+"family": "cylindrical",
+"d": 40.0,
+"D": 90.0,
+"B": 33.0
+},
+{
+"designation": "NU 2309",
+"series": "NU 23",
+"family": "cylindrical",
+"d": 45.0,
+"D": 100.0,
+"B": 36.0
+},
+{
+"designation": "NU 2310",
+"series": "NU 23",
+"family": "cylindrical",
+"d": 50.0,
+"D": 110.0,
+"B": 40.0
+},
+{
+"designation": "NU 2311",
+"series": "NU 23",
+"family": "cylindrical",
+"d": 55.0,
+"D": 120.0,
+"B": 43.0
+},
+{
+"designation": "NU 2312",
+"series": "NU 23",
+"family": "cylindrical",
+"d": 60.0,
+"D": 130.0,
+"B": 46.0
+},
+{
+"designation": "NU 2313",
+"series": "NU 23",
+"family": "cylindrical",
+"d": 65.0,
+"D": 140.0,
+"B": 48.0
+},
+{
+"designation": "NU 2314",
+"series": "NU 23",
+"family": "cylindrical",
+"d": 70.0,
+"D": 150.0,
+"B": 51.0
+},
+{
+"designation": "NU 2315",
+"series": "NU 23",
+"family": "cylindrical",
+"d": 75.0,
+"D": 160.0,
+"B": 55.0
+},
+{
+"designation": "NU 2316",
+"series": "NU 23",
+"family": "cylindrical",
+"d": 80.0,
+"D": 170.0,
+"B": 58.0
+},
+{
+"designation": "NU 2317",
+"series": "NU 23",
+"family": "cylindrical",
+"d": 85.0,
+"D": 180.0,
+"B": 60.0
+},
+{
+"designation": "NU 2318",
+"series": "NU 23",
+"family": "cylindrical",
+"d": 90.0,
+"D": 190.0,
+"B": 64.0
+},
+{
+"designation": "NU 2319",
+"series": "NU 23",
+"family": "cylindrical",
+"d": 95.0,
+"D": 200.0,
+"B": 67.0
+},
+{
+"designation": "NU 2320",
+"series": "NU 23",
+"family": "cylindrical",
+"d": 100.0,
+"D": 215.0,
+"B": 73.0
+},
+{
+"designation": "NU 2322",
+"series": "NU 23",
+"family": "cylindrical",
+"d": 110.0,
+"D": 240.0,
+"B": 80.0
+},
+{
+"designation": "21305 E",
+"series": "213",
+"family": "spherical",
+"d": 25.0,
+"D": 62.0,
+"B": 17.0
+},
+{
+"designation": "21306 E",
+"series": "213",
+"family": "spherical",
+"d": 30.0,
+"D": 72.0,
+"B": 19.0
+},
+{
+"designation": "21307 E",
+"series": "213",
+"family": "spherical",
+"d": 35.0,
+"D": 80.0,
+"B": 21.0
+},
+{
+"designation": "21308 E",
+"series": "213",
+"family": "spherical",
+"d": 40.0,
+"D": 90.0,
+"B": 23.0
+},
+{
+"designation": "21309 E",
+"series": "213",
+"family": "spherical",
+"d": 45.0,
+"D": 100.0,
+"B": 25.0
+},
+{
+"designation": "21310 E",
+"series": "213",
+"family": "spherical",
+"d": 50.0,
+"D": 110.0,
+"B": 27.0
+},
+{
+"designation": "21311 E",
+"series": "213",
+"family": "spherical",
+"d": 55.0,
+"D": 120.0,
+"B": 29.0
+},
+{
+"designation": "21312 E",
+"series": "213",
+"family": "spherical",
+"d": 60.0,
+"D": 130.0,
+"B": 31.0
+},
+{
+"designation": "21313 E",
+"series": "213",
+"family": "spherical",
+"d": 65.0,
+"D": 140.0,
+"B": 33.0
+},
+{
+"designation": "21314 E",
+"series": "213",
+"family": "spherical",
+"d": 70.0,
+"D": 150.0,
+"B": 35.0
+},
+{
+"designation": "21315 E",
+"series": "213",
+"family": "spherical",
+"d": 75.0,
+"D": 160.0,
+"B": 37.0
+},
+{
+"designation": "21316 E",
+"series": "213",
+"family": "spherical",
+"d": 80.0,
+"D": 170.0,
+"B": 39.0
+},
+{
+"designation": "21317 E",
+"series": "213",
+"family": "spherical",
+"d": 85.0,
+"D": 180.0,
+"B": 41.0
+},
+{
+"designation": "21318 E",
+"series": "213",
+"family": "spherical",
+"d": 90.0,
+"D": 190.0,
+"B": 43.0
+},
+{
+"designation": "21319 E",
+"series": "213",
+"family": "spherical",
+"d": 95.0,
+"D": 200.0,
+"B": 45.0
+},
+{
+"designation": "21320 E",
+"series": "213",
+"family": "spherical",
+"d": 100.0,
+"D": 215.0,
+"B": 47.0
+},
+{
+"designation": "21321 E",
+"series": "213",
+"family": "spherical",
+"d": 105.0,
+"D": 225.0,
+"B": 49.0
+},
+{
+"designation": "21322 E",
+"series": "213",
+"family": "spherical",
+"d": 110.0,
+"D": 240.0,
+"B": 50.0
+},
+{
+"designation": "21324 E",
+"series": "213",
+"family": "spherical",
+"d": 120.0,
+"D": 260.0,
+"B": 55.0
+},
+{
+"designation": "22205 E",
+"series": "222",
+"family": "spherical",
+"d": 25.0,
+"D": 52.0,
+"B": 18.0
+},
+{
+"designation": "22206 E",
+"series": "222",
+"family": "spherical",
+"d": 30.0,
+"D": 62.0,
+"B": 20.0
+},
+{
+"designation": "22207 E",
+"series": "222",
+"family": "spherical",
+"d": 35.0,
+"D": 72.0,
+"B": 23.0
+},
+{
+"designation": "22208 E",
+"series": "222",
+"family": "spherical",
+"d": 40.0,
+"D": 80.0,
+"B": 23.0
+},
+{
+"designation": "22209 E",
+"series": "222",
+"family": "spherical",
+"d": 45.0,
+"D": 85.0,
+"B": 23.0
+},
+{
+"designation": "22210 E",
+"series": "222",
+"family": "spherical",
+"d": 50.0,
+"D": 90.0,
+"B": 23.0
+},
+{
+"designation": "22211 E",
+"series": "222",
+"family": "spherical",
+"d": 55.0,
+"D": 100.0,
+"B": 25.0
+},
+{
+"designation": "22212 E",
+"series": "222",
+"family": "spherical",
+"d": 60.0,
+"D": 110.0,
+"B": 28.0
+},
+{
+"designation": "22213 E",
+"series": "222",
+"family": "spherical",
+"d": 65.0,
+"D": 120.0,
+"B": 31.0
+},
+{
+"designation": "22214 E",
+"series": "222",
+"family": "spherical",
+"d": 70.0,
+"D": 125.0,
+"B": 31.0
+},
+{
+"designation": "22215 E",
+"series": "222",
+"family": "spherical",
+"d": 75.0,
+"D": 130.0,
+"B": 31.0
+},
+{
+"designation": "22216 E",
+"series": "222",
+"family": "spherical",
+"d": 80.0,
+"D": 140.0,
+"B": 33.0
+},
+{
+"designation": "22217 E",
+"series": "222",
+"family": "spherical",
+"d": 85.0,
+"D": 150.0,
+"B": 36.0
+},
+{
+"designation": "22218 E",
+"series": "222",
+"family": "spherical",
+"d": 90.0,
+"D": 160.0,
+"B": 40.0
+},
+{
+"designation": "22219 E",
+"series": "222",
+"family": "spherical",
+"d": 95.0,
+"D": 170.0,
+"B": 43.0
+},
+{
+"designation": "22220 E",
+"series": "222",
+"family": "spherical",
+"d": 100.0,
+"D": 180.0,
+"B": 46.0
+},
+{
+"designation": "22222 E",
+"series": "222",
+"family": "spherical",
+"d": 110.0,
+"D": 200.0,
+"B": 53.0
+},
+{
+"designation": "22224 E",
+"series": "222",
+"family": "spherical",
+"d": 120.0,
+"D": 215.0,
+"B": 58.0
+},
+{
+"designation": "22308 E",
+"series": "223",
+"family": "spherical",
+"d": 40.0,
+"D": 90.0,
+"B": 33.0
+},
+{
+"designation": "22309 E",
+"series": "223",
+"family": "spherical",
+"d": 45.0,
+"D": 100.0,
+"B": 36.0
+},
+{
+"designation": "22310 E",
+"series": "223",
+"family": "spherical",
+"d": 50.0,
+"D": 110.0,
+"B": 40.0
+},
+{
+"designation": "22311 E",
+"series": "223",
+"family": "spherical",
+"d": 55.0,
+"D": 120.0,
+"B": 43.0
+},
+{
+"designation": "22312 E",
+"series": "223",
+"family": "spherical",
+"d": 60.0,
+"D": 130.0,
+"B": 46.0
+},
+{
+"designation": "22313 E",
+"series": "223",
+"family": "spherical",
+"d": 65.0,
+"D": 140.0,
+"B": 48.0
+},
+{
+"designation": "22314 E",
+"series": "223",
+"family": "spherical",
+"d": 70.0,
+"D": 150.0,
+"B": 51.0
+},
+{
+"designation": "22315 E",
+"series": "223",
+"family": "spherical",
+"d": 75.0,
+"D": 160.0,
+"B": 55.0
+},
+{
+"designation": "22316 E",
+"series": "223",
+"family": "spherical",
+"d": 80.0,
+"D": 170.0,
+"B": 58.0
+},
+{
+"designation": "22317 E",
+"series": "223",
+"family": "spherical",
+"d": 85.0,
+"D": 180.0,
+"B": 60.0
+},
+{
+"designation": "22318 E",
+"series": "223",
+"family": "spherical",
+"d": 90.0,
+"D": 190.0,
+"B": 64.0
+},
+{
+"designation": "22319 E",
+"series": "223",
+"family": "spherical",
+"d": 95.0,
+"D": 200.0,
+"B": 67.0
+},
+{
+"designation": "22320 E",
+"series": "223",
+"family": "spherical",
+"d": 100.0,
+"D": 215.0,
+"B": 73.0
+},
+{
+"designation": "22322 E",
+"series": "223",
+"family": "spherical",
+"d": 110.0,
+"D": 240.0,
+"B": 80.0
+},
+{
+"designation": "30202",
+"series": "302",
+"family": "tapered",
+"d": 15.0,
+"D": 35.0,
+"B": 11.75
+},
+{
+"designation": "30203",
+"series": "302",
+"family": "tapered",
+"d": 17.0,
+"D": 40.0,
+"B": 13.25
+},
+{
+"designation": "30204",
+"series": "302",
+"family": "tapered",
+"d": 20.0,
+"D": 47.0,
+"B": 15.25
+},
+{
+"designation": "30205",
+"series": "302",
+"family": "tapered",
+"d": 25.0,
+"D": 52.0,
+"B": 16.25
+},
+{
+"designation": "30206",
+"series": "302",
+"family": "tapered",
+"d": 30.0,
+"D": 62.0,
+"B": 17.25
+},
+{
+"designation": "30207",
+"series": "302",
+"family": "tapered",
+"d": 35.0,
+"D": 72.0,
+"B": 18.25
+},
+{
+"designation": "30208",
+"series": "302",
+"family": "tapered",
+"d": 40.0,
+"D": 80.0,
+"B": 19.75
+},
+{
+"designation": "30209",
+"series": "302",
+"family": "tapered",
+"d": 45.0,
+"D": 85.0,
+"B": 20.75
+},
+{
+"designation": "30210",
+"series": "302",
+"family": "tapered",
+"d": 50.0,
+"D": 90.0,
+"B": 21.75
+},
+{
+"designation": "30211",
+"series": "302",
+"family": "tapered",
+"d": 55.0,
+"D": 100.0,
+"B": 22.75
+},
+{
+"designation": "30212",
+"series": "302",
+"family": "tapered",
+"d": 60.0,
+"D": 110.0,
+"B": 23.75
+},
+{
+"designation": "30213",
+"series": "302",
+"family": "tapered",
+"d": 65.0,
+"D": 120.0,
+"B": 24.75
+},
+{
+"designation": "30214",
+"series": "302",
+"family": "tapered",
+"d": 70.0,
+"D": 125.0,
+"B": 26.25
+},
+{
+"designation": "30215",
+"series": "302",
+"family": "tapered",
+"d": 75.0,
+"D": 130.0,
+"B": 27.25
+},
+{
+"designation": "30216",
+"series": "302",
+"family": "tapered",
+"d": 80.0,
+"D": 140.0,
+"B": 28.25
+},
+{
+"designation": "30217",
+"series": "302",
+"family": "tapered",
+"d": 85.0,
+"D": 150.0,
+"B": 30.5
+},
+{
+"designation": "30218",
+"series": "302",
+"family": "tapered",
+"d": 90.0,
+"D": 160.0,
+"B": 32.5
+},
+{
+"designation": "30219",
+"series": "302",
+"family": "tapered",
+"d": 95.0,
+"D": 170.0,
+"B": 34.5
+},
+{
+"designation": "30220",
+"series": "302",
+"family": "tapered",
+"d": 100.0,
+"D": 180.0,
+"B": 37.0
+},
+{
+"designation": "30222",
+"series": "302",
+"family": "tapered",
+"d": 110.0,
+"D": 200.0,
+"B": 41.0
+},
+{
+"designation": "30302",
+"series": "303",
+"family": "tapered",
+"d": 15.0,
+"D": 42.0,
+"B": 14.25
+},
+{
+"designation": "30303",
+"series": "303",
+"family": "tapered",
+"d": 17.0,
+"D": 47.0,
+"B": 15.25
+},
+{
+"designation": "30304",
+"series": "303",
+"family": "tapered",
+"d": 20.0,
+"D": 52.0,
+"B": 16.25
+},
+{
+"designation": "30305",
+"series": "303",
+"family": "tapered",
+"d": 25.0,
+"D": 62.0,
+"B": 18.25
+},
+{
+"designation": "30306",
+"series": "303",
+"family": "tapered",
+"d": 30.0,
+"D": 72.0,
+"B": 20.75
+},
+{
+"designation": "30307",
+"series": "303",
+"family": "tapered",
+"d": 35.0,
+"D": 80.0,
+"B": 22.75
+},
+{
+"designation": "30308",
+"series": "303",
+"family": "tapered",
+"d": 40.0,
+"D": 90.0,
+"B": 25.25
+},
+{
+"designation": "30309",
+"series": "303",
+"family": "tapered",
+"d": 45.0,
+"D": 100.0,
+"B": 27.25
+},
+{
+"designation": "30310",
+"series": "303",
+"family": "tapered",
+"d": 50.0,
+"D": 110.0,
+"B": 29.25
+},
+{
+"designation": "30311",
+"series": "303",
+"family": "tapered",
+"d": 55.0,
+"D": 120.0,
+"B": 31.5
+},
+{
+"designation": "30312",
+"series": "303",
+"family": "tapered",
+"d": 60.0,
+"D": 130.0,
+"B": 33.5
+},
+{
+"designation": "30313",
+"series": "303",
+"family": "tapered",
+"d": 65.0,
+"D": 140.0,
+"B": 36.0
+},
+{
+"designation": "30314",
+"series": "303",
+"family": "tapered",
+"d": 70.0,
+"D": 150.0,
+"B": 38.0
+},
+{
+"designation": "30315",
+"series": "303",
+"family": "tapered",
+"d": 75.0,
+"D": 160.0,
+"B": 40.0
+},
+{
+"designation": "30316",
+"series": "303",
+"family": "tapered",
+"d": 80.0,
+"D": 170.0,
+"B": 42.5
+},
+{
+"designation": "30317",
+"series": "303",
+"family": "tapered",
+"d": 85.0,
+"D": 180.0,
+"B": 44.5
+},
+{
+"designation": "30318",
+"series": "303",
+"family": "tapered",
+"d": 90.0,
+"D": 190.0,
+"B": 46.5
+},
+{
+"designation": "30320",
+"series": "303",
+"family": "tapered",
+"d": 100.0,
+"D": 215.0,
+"B": 51.5
+},
+{
+"designation": "32004 X",
+"series": "320 X",
+"family": "tapered",
+"d": 20.0,
+"D": 42.0,
+"B": 15.0
+},
+{
+"designation": "32005 X",
+"series": "320 X",
+"family": "tapered",
+"d": 25.0,
+"D": 47.0,
+"B": 15.0
+},
+{
+"designation": "32006 X",
+"series": "320 X",
+"family": "tapered",
+"d": 30.0,
+"D": 55.0,
+"B": 17.0
+},
+{
+"designation": "32007 X",
+"series": "320 X",
+"family": "tapered",
+"d": 35.0,
+"D": 62.0,
+"B": 18.0
+},
+{
+"designation": "32008 X",
+"series": "320 X",
+"family": "tapered",
+"d": 40.0,
+"D": 68.0,
+"B": 19.0
+},
+{
+"designation": "32009 X",
+"series": "320 X",
+"family": "tapered",
+"d": 45.0,
+"D": 75.0,
+"B": 20.0
+},
+{
+"designation": "32010 X",
+"series": "320 X",
+"family": "tapered",
+"d": 50.0,
+"D": 80.0,
+"B": 20.0
+},
+{
+"designation": "32011 X",
+"series": "320 X",
+"family": "tapered",
+"d": 55.0,
+"D": 90.0,
+"B": 23.0
+},
+{
+"designation": "32012 X",
+"series": "320 X",
+"family": "tapered",
+"d": 60.0,
+"D": 95.0,
+"B": 23.0
+},
+{
+"designation": "32013 X",
+"series": "320 X",
+"family": "tapered",
+"d": 65.0,
+"D": 100.0,
+"B": 23.0
+},
+{
+"designation": "32014 X",
+"series": "320 X",
+"family": "tapered",
+"d": 70.0,
+"D": 110.0,
+"B": 25.0
+},
+{
+"designation": "32015 X",
+"series": "320 X",
+"family": "tapered",
+"d": 75.0,
+"D": 115.0,
+"B": 25.0
+},
+{
+"designation": "32016 X",
+"series": "320 X",
+"family": "tapered",
+"d": 80.0,
+"D": 125.0,
+"B": 29.0
+},
+{
+"designation": "32204",
+"series": "322",
+"family": "tapered",
+"d": 20.0,
+"D": 47.0,
+"B": 19.25
+},
+{
+"designation": "32205",
+"series": "322",
+"family": "tapered",
+"d": 25.0,
+"D": 52.0,
+"B": 19.25
+},
+{
+"designation": "32206",
+"series": "322",
+"family": "tapered",
+"d": 30.0,
+"D": 62.0,
+"B": 21.25
+},
+{
+"designation": "32207",
+"series": "322",
+"family": "tapered",
+"d": 35.0,
+"D": 72.0,
+"B": 24.25
+},
+{
+"designation": "32208",
+"series": "322",
+"family": "tapered",
+"d": 40.0,
+"D": 80.0,
+"B": 24.75
+},
+{
+"designation": "32209",
+"series": "322",
+"family": "tapered",
+"d": 45.0,
+"D": 85.0,
+"B": 24.75
+},
+{
+"designation": "32210",
+"series": "322",
+"family": "tapered",
+"d": 50.0,
+"D": 90.0,
+"B": 24.75
+},
+{
+"designation": "32211",
+"series": "322",
+"family": "tapered",
+"d": 55.0,
+"D": 100.0,
+"B": 26.75
+},
+{
+"designation": "32212",
+"series": "322",
+"family": "tapered",
+"d": 60.0,
+"D": 110.0,
+"B": 29.75
+},
+{
+"designation": "32213",
+"series": "322",
+"family": "tapered",
+"d": 65.0,
+"D": 120.0,
+"B": 32.75
+},
+{
+"designation": "32214",
+"series": "322",
+"family": "tapered",
+"d": 70.0,
+"D": 125.0,
+"B": 33.25
+},
+{
+"designation": "32215",
+"series": "322",
+"family": "tapered",
+"d": 75.0,
+"D": 130.0,
+"B": 33.25
+},
+{
+"designation": "32216",
+"series": "322",
+"family": "tapered",
+"d": 80.0,
+"D": 140.0,
+"B": 35.25
+},
+{
+"designation": "32217",
+"series": "322",
+"family": "tapered",
+"d": 85.0,
+"D": 150.0,
+"B": 38.5
+},
+{
+"designation": "32218",
+"series": "322",
+"family": "tapered",
+"d": 90.0,
+"D": 160.0,
+"B": 42.5
+},
+{
+"designation": "32220",
+"series": "322",
+"family": "tapered",
+"d": 100.0,
+"D": 180.0,
+"B": 49.0
+},
+{
+"designation": "51100",
+"series": "511",
+"family": "thrust",
+"d": 10.0,
+"D": 24.0,
+"B": 9.0
+},
+{
+"designation": "51101",
+"series": "511",
+"family": "thrust",
+"d": 12.0,
+"D": 26.0,
+"B": 9.0
+},
+{
+"designation": "51102",
+"series": "511",
+"family": "thrust",
+"d": 15.0,
+"D": 28.0,
+"B": 9.0
+},
+{
+"designation": "51103",
+"series": "511",
+"family": "thrust",
+"d": 17.0,
+"D": 30.0,
+"B": 9.0
+},
+{
+"designation": "51104",
+"series": "511",
+"family": "thrust",
+"d": 20.0,
+"D": 35.0,
+"B": 10.0
+},
+{
+"designation": "51105",
+"series": "511",
+"family": "thrust",
+"d": 25.0,
+"D": 42.0,
+"B": 11.0
+},
+{
+"designation": "51106",
+"series": "511",
+"family": "thrust",
+"d": 30.0,
+"D": 47.0,
+"B": 11.0
+},
+{
+"designation": "51107",
+"series": "511",
+"family": "thrust",
+"d": 35.0,
+"D": 52.0,
+"B": 12.0
+},
+{
+"designation": "51108",
+"series": "511",
+"family": "thrust",
+"d": 40.0,
+"D": 60.0,
+"B": 13.0
+},
+{
+"designation": "51109",
+"series": "511",
+"family": "thrust",
+"d": 45.0,
+"D": 65.0,
+"B": 14.0
+},
+{
+"designation": "51110",
+"series": "511",
+"family": "thrust",
+"d": 50.0,
+"D": 70.0,
+"B": 14.0
+},
+{
+"designation": "51111",
+"series": "511",
+"family": "thrust",
+"d": 55.0,
+"D": 78.0,
+"B": 16.0
+},
+{
+"designation": "51112",
+"series": "511",
+"family": "thrust",
+"d": 60.0,
+"D": 85.0,
+"B": 17.0
+},
+{
+"designation": "51113",
+"series": "511",
+"family": "thrust",
+"d": 65.0,
+"D": 90.0,
+"B": 18.0
+},
+{
+"designation": "51114",
+"series": "511",
+"family": "thrust",
+"d": 70.0,
+"D": 95.0,
+"B": 18.0
+},
+{
+"designation": "51115",
+"series": "511",
+"family": "thrust",
+"d": 75.0,
+"D": 100.0,
+"B": 19.0
+},
+{
+"designation": "51116",
+"series": "511",
+"family": "thrust",
+"d": 80.0,
+"D": 105.0,
+"B": 19.0
+},
+{
+"designation": "51117",
+"series": "511",
+"family": "thrust",
+"d": 85.0,
+"D": 110.0,
+"B": 19.0
+},
+{
+"designation": "51118",
+"series": "511",
+"family": "thrust",
+"d": 90.0,
+"D": 120.0,
+"B": 22.0
+},
+{
+"designation": "51120",
+"series": "511",
+"family": "thrust",
+"d": 100.0,
+"D": 135.0,
+"B": 25.0
+},
+{
+"designation": "51200",
+"series": "512",
+"family": "thrust",
+"d": 10.0,
+"D": 26.0,
+"B": 11.0
+},
+{
+"designation": "51201",
+"series": "512",
+"family": "thrust",
+"d": 12.0,
+"D": 28.0,
+"B": 11.0
+},
+{
+"designation": "51202",
+"series": "512",
+"family": "thrust",
+"d": 15.0,
+"D": 32.0,
+"B": 12.0
+},
+{
+"designation": "51203",
+"series": "512",
+"family": "thrust",
+"d": 17.0,
+"D": 35.0,
+"B": 12.0
+},
+{
+"designation": "51204",
+"series": "512",
+"family": "thrust",
+"d": 20.0,
+"D": 40.0,
+"B": 14.0
+},
+{
+"designation": "51205",
+"series": "512",
+"family": "thrust",
+"d": 25.0,
+"D": 47.0,
+"B": 15.0
+},
+{
+"designation": "51206",
+"series": "512",
+"family": "thrust",
+"d": 30.0,
+"D": 52.0,
+"B": 16.0
+},
+{
+"designation": "51207",
+"series": "512",
+"family": "thrust",
+"d": 35.0,
+"D": 62.0,
+"B": 18.0
+},
+{
+"designation": "51208",
+"series": "512",
+"family": "thrust",
+"d": 40.0,
+"D": 68.0,
+"B": 19.0
+},
+{
+"designation": "51209",
+"series": "512",
+"family": "thrust",
+"d": 45.0,
+"D": 73.0,
+"B": 20.0
+},
+{
+"designation": "51210",
+"series": "512",
+"family": "thrust",
+"d": 50.0,
+"D": 78.0,
+"B": 22.0
+},
+{
+"designation": "51211",
+"series": "512",
+"family": "thrust",
+"d": 55.0,
+"D": 90.0,
+"B": 25.0
+},
+{
+"designation": "51212",
+"series": "512",
+"family": "thrust",
+"d": 60.0,
+"D": 95.0,
+"B": 26.0
+},
+{
+"designation": "51213",
+"series": "512",
+"family": "thrust",
+"d": 65.0,
+"D": 100.0,
+"B": 27.0
+},
+{
+"designation": "51214",
+"series": "512",
+"family": "thrust",
+"d": 70.0,
+"D": 105.0,
+"B": 27.0
+},
+{
+"designation": "51215",
+"series": "512",
+"family": "thrust",
+"d": 75.0,
+"D": 110.0,
+"B": 27.0
+},
+{
+"designation": "51216",
+"series": "512",
+"family": "thrust",
+"d": 80.0,
+"D": 115.0,
+"B": 28.0
+},
+{
+"designation": "51217",
+"series": "512",
+"family": "thrust",
+"d": 85.0,
+"D": 125.0,
+"B": 31.0
+},
+{
+"designation": "51218",
+"series": "512",
+"family": "thrust",
+"d": 90.0,
+"D": 135.0,
+"B": 35.0
+},
+{
+"designation": "51220",
+"series": "512",
+"family": "thrust",
+"d": 100.0,
+"D": 150.0,
+"B": 38.0
+},
+{
+"designation": "51305",
+"series": "513",
+"family": "thrust",
+"d": 25.0,
+"D": 52.0,
+"B": 18.0
+},
+{
+"designation": "51306",
+"series": "513",
+"family": "thrust",
+"d": 30.0,
+"D": 60.0,
+"B": 21.0
+},
+{
+"designation": "51307",
+"series": "513",
+"family": "thrust",
+"d": 35.0,
+"D": 68.0,
+"B": 24.0
+},
+{
+"designation": "51308",
+"series": "513",
+"family": "thrust",
+"d": 40.0,
+"D": 78.0,
+"B": 26.0
+},
+{
+"designation": "51309",
+"series": "513",
+"family": "thrust",
+"d": 45.0,
+"D": 85.0,
+"B": 28.0
+},
+{
+"designation": "51310",
+"series": "513",
+"family": "thrust",
+"d": 50.0,
+"D": 95.0,
+"B": 31.0
+},
+{
+"designation": "51311",
+"series": "513",
+"family": "thrust",
+"d": 55.0,
+"D": 105.0,
+"B": 35.0
+},
+{
+"designation": "51312",
+"series": "513",
+"family": "thrust",
+"d": 60.0,
+"D": 110.0,
+"B": 35.0
+},
+{
+"designation": "51313",
+"series": "513",
+"family": "thrust",
+"d": 65.0,
+"D": 115.0,
+"B": 36.0
+},
+{
+"designation": "51314",
+"series": "513",
+"family": "thrust",
+"d": 70.0,
+"D": 125.0,
+"B": 40.0
+},
+{
+"designation": "NA 4904",
+"series": "NA 49",
+"family": "needle",
+"d": 20.0,
+"D": 37.0,
+"B": 17.0
+},
+{
+"designation": "NA 4905",
+"series": "NA 49",
+"family": "needle",
+"d": 25.0,
+"D": 42.0,
+"B": 17.0
+},
+{
+"designation": "NA 4906",
+"series": "NA 49",
+"family": "needle",
+"d": 30.0,
+"D": 47.0,
+"B": 17.0
+},
+{
+"designation": "NA 4907",
+"series": "NA 49",
+"family": "needle",
+"d": 35.0,
+"D": 55.0,
+"B": 20.0
+},
+{
+"designation": "NA 4908",
+"series": "NA 49",
+"family": "needle",
+"d": 40.0,
+"D": 62.0,
+"B": 22.0
+},
+{
+"designation": "NA 4909",
+"series": "NA 49",
+"family": "needle",
+"d": 45.0,
+"D": 68.0,
+"B": 22.0
+},
+{
+"designation": "NA 4910",
+"series": "NA 49",
+"family": "needle",
+"d": 50.0,
+"D": 72.0,
+"B": 22.0
+},
+{
+"designation": "NA 4911",
+"series": "NA 49",
+"family": "needle",
+"d": 55.0,
+"D": 80.0,
+"B": 25.0
+},
+{
+"designation": "NA 4912",
+"series": "NA 49",
+"family": "needle",
+"d": 60.0,
+"D": 85.0,
+"B": 25.0
+},
+{
+"designation": "NA 4913",
+"series": "NA 49",
+"family": "needle",
+"d": 65.0,
+"D": 90.0,
+"B": 25.0
+},
+{
+"designation": "NA 4914",
+"series": "NA 49",
+"family": "needle",
+"d": 70.0,
+"D": 100.0,
+"B": 30.0
+},
+{
+"designation": "HK 1010",
+"series": "HK (casquillo)",
+"family": "needle",
+"d": 10.0,
+"D": 14.0,
+"B": 10.0
+},
+{
+"designation": "HK 1210",
+"series": "HK (casquillo)",
+"family": "needle",
+"d": 12.0,
+"D": 16.0,
+"B": 10.0
+},
+{
+"designation": "HK 1412",
+"series": "HK (casquillo)",
+"family": "needle",
+"d": 14.0,
+"D": 20.0,
+"B": 12.0
+},
+{
+"designation": "HK 1512",
+"series": "HK (casquillo)",
+"family": "needle",
+"d": 15.0,
+"D": 21.0,
+"B": 12.0
+},
+{
+"designation": "HK 1612",
+"series": "HK (casquillo)",
+"family": "needle",
+"d": 16.0,
+"D": 22.0,
+"B": 12.0
+},
+{
+"designation": "HK 1812",
+"series": "HK (casquillo)",
+"family": "needle",
+"d": 18.0,
+"D": 24.0,
+"B": 12.0
+},
+{
+"designation": "HK 2016",
+"series": "HK (casquillo)",
+"family": "needle",
+"d": 20.0,
+"D": 26.0,
+"B": 16.0
+},
+{
+"designation": "HK 2516",
+"series": "HK (casquillo)",
+"family": "needle",
+"d": 25.0,
+"D": 32.0,
+"B": 16.0
+},
+{
+"designation": "HK 3016",
+"series": "HK (casquillo)",
+"family": "needle",
+"d": 30.0,
+"D": 37.0,
+"B": 16.0
+},
+{
+"designation": "HK 3520",
+"series": "HK (casquillo)",
+"family": "needle",
+"d": 35.0,
+"D": 42.0,
+"B": 20.0
+},
+{
+"designation": "HK 4020",
+"series": "HK (casquillo)",
+"family": "needle",
+"d": 40.0,
+"D": 47.0,
+"B": 20.0
+},
+{
+"designation": "HK 4520",
+"series": "HK (casquillo)",
+"family": "needle",
+"d": 45.0,
+"D": 52.0,
+"B": 20.0
+},
+{
+"designation": "HK 5024",
+"series": "HK (casquillo)",
+"family": "needle",
+"d": 50.0,
+"D": 58.0,
+"B": 24.0
+},
+{
+"designation": "UC 201",
+"series": "UC 2",
+"family": "insert",
+"d": 12.0,
+"D": 47.0,
+"B": 31.0
+},
+{
+"designation": "UC 202",
+"series": "UC 2",
+"family": "insert",
+"d": 15.0,
+"D": 47.0,
+"B": 31.0
+},
+{
+"designation": "UC 203",
+"series": "UC 2",
+"family": "insert",
+"d": 17.0,
+"D": 47.0,
+"B": 31.0
+},
+{
+"designation": "UC 204",
+"series": "UC 2",
+"family": "insert",
+"d": 20.0,
+"D": 47.0,
+"B": 31.0
+},
+{
+"designation": "UC 205",
+"series": "UC 2",
+"family": "insert",
+"d": 25.0,
+"D": 52.0,
+"B": 34.1
+},
+{
+"designation": "UC 206",
+"series": "UC 2",
+"family": "insert",
+"d": 30.0,
+"D": 62.0,
+"B": 38.1
+},
+{
+"designation": "UC 207",
+"series": "UC 2",
+"family": "insert",
+"d": 35.0,
+"D": 72.0,
+"B": 42.9
+},
+{
+"designation": "UC 208",
+"series": "UC 2",
+"family": "insert",
+"d": 40.0,
+"D": 80.0,
+"B": 49.2
+},
+{
+"designation": "UC 209",
+"series": "UC 2",
+"family": "insert",
+"d": 45.0,
+"D": 85.0,
+"B": 49.2
+},
+{
+"designation": "UC 210",
+"series": "UC 2",
+"family": "insert",
+"d": 50.0,
+"D": 90.0,
+"B": 51.6
+},
+{
+"designation": "UC 211",
+"series": "UC 2",
+"family": "insert",
+"d": 55.0,
+"D": 100.0,
+"B": 55.6
+},
+{
+"designation": "UC 212",
+"series": "UC 2",
+"family": "insert",
+"d": 60.0,
+"D": 110.0,
+"B": 65.1
+},
+{
+"designation": "UC 213",
+"series": "UC 2",
+"family": "insert",
+"d": 65.0,
+"D": 120.0,
+"B": 65.1
+}
+]
+}
