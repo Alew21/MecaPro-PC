@@ -41,7 +41,7 @@ jobs:
           pyinstaller MecaPro.py --noconfirm --onefile --windowed --name MecaPro
           --icon mecapro/assets/icon.ico
           --add-data "mecapro/assets;mecapro/assets"
-          --exclude-module tkinter --exclude-module pkg_resources --exclude-module setuptools
+          --exclude-module tkinter --exclude-module pkg_resources --exclude-module setuptools --hidden-import sounddevice --hidden-import segno
 
       - name: Subir MecaPro.exe
         uses: actions/upload-artifact@v4
